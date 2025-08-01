@@ -1,5 +1,5 @@
 # Descripción del problema
-
+_isa_
 
 
 
@@ -19,12 +19,16 @@
 # Proceso de interacción 
 - diagrama de flujo
 
+_isa_
+
 # Glosario
 
 # Requisitos funcionales
 
 # Exploración de antecedentes
 - al menos 3 apps similares
+
+_isa_
 
 # Story mapping
 - en miro o canva
