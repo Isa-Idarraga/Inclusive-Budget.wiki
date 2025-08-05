@@ -11,8 +11,18 @@
 - diagrama que muestre como se relacionan entidades que componen el dominio del negocio y la solución planteada en la definición del producto
 
 # Descripción de los componentes
-- componentes y subsistemas de la arquitectura del proyecto, especificar tecnologias que se van a usar para implementar dicho componente.
-cada componente tiene su propia funcionalidad y puede interactuar con otros componentes a traves de interfaces definidas 
+
+| **Capa**       | **Tecnología Sugerida**                                        |
+|----------------|----------------------------------------------------------------|
+| **FrontEnd**   | React y Next.js + Bootstrap                                    |
+| **BackEnd**    | Django REST                                                    |
+| **BD**         | PostgreSQL                                                     |
+| **IA**         | Python + OpenAI                                                |
+| **Seguridad**  | DRF + Django SimpleJWT, RBAC (Control de acceso Basado en Roles|
+| **Dashboards** | Django                                                         |
+| **Auditorías** | Excel                                                          |
+| **Despliegue** | AWS                                                            |
+
 
 # Diagrama de componentes 
 - diagrama de componentes. Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos no funcionales prioritarios
