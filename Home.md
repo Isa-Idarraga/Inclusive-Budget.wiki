@@ -82,23 +82,23 @@ Estas dimensiones garantizan que el sistema responda de forma fluida durante el 
 
 El sistema también considera requerimientos clave que complementan las funcionalidades descritas. A continuación, se enumeran los principales:
 
-#### RNF01 – Validación de datos vacíos o inconsistentes
+#### [RNF01 – Validación de datos vacíos o inconsistentes](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/19)
 - Todos los formularios incluyen campos obligatorios y validaciones automáticas.
 - Si un usuario intenta guardar datos incompletos o erróneos (ej. medidas negativas, campos vacíos), el sistema impide la acción y muestra mensajes de error claros.
 - **Relacionado con:** HU5, HU8, HU16
 
-#### RNF02 – Autenticación segura de usuarios
+#### [RNF02 – Autenticación segura de usuarios](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/21)
 - Cada usuario accede al sistema mediante un login con usuario y contraseña, garantizando que solo personal autorizado pueda ingresar.
 - Las contraseñas se almacenan encriptadas.
 - Si las credenciales son incorrectas, el sistema bloquea el acceso e informa al usuario.
 - **Relacionado con:** HU21
 
-#### RNF03 – Control de acceso por roles
+#### [RNF03 – Control de acceso por roles](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/22)
 - Según su rol (Administrador, Jefe de Obra o Gestor de Inventario), los usuarios acceden únicamente a los módulos que les corresponde.
 - Las funciones del sistema se ocultan o bloquean automáticamente si no están permitidas, previniendo accesos indebidos.
 - **Relacionado con:** HU3, HU13, HU16
 
-#### RNF04 – Carga rápida del sistema
+#### [RNF04 – Carga rápida del sistema](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/23)
 - Las vistas principales deben cargar en menos de 3 segundos, incluso con gran volumen de datos.
 - Esto mejora la experiencia del usuario al consultar dashboards (HU20), exportar a Excel (HU19) o navegar presupuestos complejos (HU6).
 
