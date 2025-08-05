@@ -28,12 +28,3 @@
 # Diagrama de componentes 
 - diagrama de componentes. Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos no funcionales prioritarios
 
-# Prototipo
-- prototipo dinamico para las primeras pruebas de aceptacion  por parte del usuario
-
-_isa
-
-# Prueba de prototipo 
-- casos de prueba iniciales, indicar si el usuario lo acepta 
-
-_isa_
