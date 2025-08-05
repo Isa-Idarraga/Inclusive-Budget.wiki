@@ -45,7 +45,8 @@ al menos 3
 diagrama de flujo
 
 # Story Mapping
-en miro o canva
+
+![inclusive-Storymapping](https://github.com/user-attachments/assets/2700cf7a-8f57-4e61-ae08-8cb9df9a3e96)
 
 
 # Backlog
