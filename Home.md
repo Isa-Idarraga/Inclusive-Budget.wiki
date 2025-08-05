@@ -17,7 +17,7 @@ descripcion proyecto
 - [Story Mapping](#story-mapping)
 - [Backlog](#backlog)
 - [Dimensiones del Sistema y Requisitos No Funcionales](#Dimensiones-del-Sistema-y-Requisitos-No-Funcionales)
-
+- [Historias de usuario](# Historias de usuario)
 
 # Personas y roles
 
@@ -50,6 +50,34 @@ diagrama de flujo
 
 
 Link directo al miro: https://miro.com/welcomeonboard/WFd5NGZNYVBkaWtmWkFtN0lkdEtUTGNTcEMxOHVUU2pERmFNYm1uS1lXM0xSOVBUZE9naStDQ1pXcHdRcFNQN1Rsem9hRWFwc0tNTmhrWWtaYk5uTjJjY2YxU2xzTnJ2MlhyQ25VcWpzTkt2QWcvNGhhblU0RjQ5M2hBN0NqSUNyVmtkMG5hNDA3dVlncnBvRVB2ZXBnPT0hdjE=?share_link_id=712840645933
+
+# Historias de usuario
+
+| Código | Historia de Usuario                                                                                      |
+|--------|----------------------------------------------------------------------------------------------------------|
+| HU01   | [Crear un nuevo proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/1)                     |
+| HU02   | [Consultar el historial de proyectos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/2)         |
+| HU03   | [Añadir componentes estándar al presupuesto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/3) |
+| HU04   | [Crear procesos personalizados en el presupuesto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/4) |
+| HU05   | [Ingresar medidas exactas para calcular materiales](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/5) |
+| HU06   | [Visualizar presupuesto detallado por componente y etapa](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/6) |
+| HU07   | [Registrar roles de trabajadores en un proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/7) |
+| HU08   | [Asignar tarifa diaria a cada rol de trabajador](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/8) |
+| HU09   | [Editar o eliminar roles y tarifas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/9)           |
+| HU10   | [Generar presupuesto estimado con IA](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/10)        |
+| HU11   | [Registrar entrada de materiales por lote y fecha](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/11) |
+| HU12   | [Registrar gasto de materiales en obras](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/13)     |
+| HU13   | [Adjuntar fotos de comprobantes de compra](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/15)   |
+| HU14   | [Editar precios y datos de materiales](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/17)       |
+| HU15   | [Eliminar materiales obsoletos del catálogo](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/20) |
+| HU16   | [Agregar nuevos materiales a la base de datos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/24) |
+| HU17   | [Registrar uso diario de materiales en calendario](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/18) |
+| HU18   | [Mostrar gráficos de presupuesto vs gasto real](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/16) |
+| HU19   | [Exportar datos e informes a Excel](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/14)         |
+| HU20   | [Consultar dashboards visuales del proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/12) |
+| HU21   | [Iniciar sesión con usuario y contraseña](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/25)    |
+
+
 
 # Backlog
 link
