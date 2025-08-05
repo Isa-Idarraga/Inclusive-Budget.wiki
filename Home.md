@@ -54,4 +54,4 @@ Link directo al miro: https://miro.com/welcomeonboard/WFd5NGZNYVBkaWtmWkFtN0lkdE
 # Backlog
 link
 
-#Dimensiones del Sistema y Requisitos No Funcionales
+# Dimensiones del Sistema y Requisitos No Funcionales
