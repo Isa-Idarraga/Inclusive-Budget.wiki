@@ -14,6 +14,7 @@
 
 | **Capa**       | **Tecnología Sugerida**                                        |
 |----------------|----------------------------------------------------------------|
+| **Interfaz Web**| HTML + CSS                                                |
 | **FrontEnd**   | React y Next.js + Bootstrap                                    |
 | **BackEnd**    | Django REST                                                    |
 | **BD**         | PostgreSQL                                                     |
