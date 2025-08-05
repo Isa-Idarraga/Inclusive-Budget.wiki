@@ -47,25 +47,6 @@ diagrama de flujo
 # Story Mapping
 en miro o canva
 
-# Diseño de la Arquitectura
-
-
-
-
-
-## Descripción de los componentes
-
-| **Capa**       | **Tecnología Sugerida**                                        |
-|----------------|----------------------------------------------------------------|
-| **FrontEnd**   | React y Next.js + Bootstrap                                    |
-| **BackEnd**    | Django REST                                                    |
-| **BD**         | PostgreSQL                                                     |
-| **IA**         | Python + OpenAI                                                |
-| **Seguridad**  | DRF + Django SimpleJWT, RBAC (Control de acceso Basado en Roles|
-| **Dashboards** | Django                                                         |
-| **Auditorías** | Excel                                                          |
-| **Despliegue** | AWS                                                            |
-
 
 # Backlog
 link
