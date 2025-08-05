@@ -16,7 +16,7 @@ descripcion proyecto
 - [Proceso de Interacción ](#proceso-de-interacción)
 - [Story Mapping](#story-mapping)
 - [Backlog](#backlog)
-
+- [Dimensiones del Sistema y Requisitos No Funcionales](#Dimensiones del Sistema y Requisitos No Funcionales)
 
 
 # Personas y roles
@@ -54,3 +54,4 @@ Link directo al miro: https://miro.com/welcomeonboard/WFd5NGZNYVBkaWtmWkFtN0lkdE
 # Backlog
 link
 
+#Dimensiones del Sistema y Requisitos No Funcionales
