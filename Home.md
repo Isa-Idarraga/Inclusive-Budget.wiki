@@ -17,7 +17,7 @@ descripcion proyecto
 - [Story Mapping](#story-mapping)
 - [Backlog](#backlog)
 - [Dimensiones del Sistema y Requisitos No Funcionales](#Dimensiones-del-Sistema-y-Requisitos-No-Funcionales)
-- [Historias de usuario](# Historias de usuario)
+- [Historias de usuario](#Historias-de-usuario)
 
 # Personas y roles
 
