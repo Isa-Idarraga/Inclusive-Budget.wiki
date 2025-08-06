@@ -33,10 +33,38 @@ Su uso esta dirigido principalmente a constructores, ingenieros civiles, arquite
 | Samuel Deossa         | sdeossag@eafit.edu.co      | Diseñador / UX                        |
 
 # Descripción del Problema
-descripcionsita 
+
+En el sector de la construcción, especialmente en obras pequeñas y medianas, la gestión de presupuestos generalmente se hace de forma manual, desorganizada y sin trazabilidad real entre lo planeado y lo ejecutado. Los jefes de obra y encargados de presupuesto dependen de hojas de Excel, cálculos aproximados o experiencia pura para estimar y calcular costos y materiales, lo cual puede generar:
+
+- Falta de precisión en los presupuestos iniciales.
+
+- Dificultades para justificar o identificar compras, sobrecostos o ajustes.
+
+- Falta de control entre el presupuesto teórico y el gasto real en obra.
+
+- Ausencia de visualización clara del avance económico por etapa.
+
+Todo esto contribuye a desvíos financieros, mala planificación y pérdida de control operativo durante el desarrollo de la obra.
 
 # Solución 
-solucion planteada
+
+Inclusive-Budget es una plataforma web diseñada para digitalizar y automatizar el proceso de presupuestación, control de materiales y seguimiento económico en obras de construcción, enfocándose en casas, hasta la etapa de obra negra.
+
+La plataforma permite:
+
+- Crear proyectos de obra con datos básicos y generar automáticamente un presupuesto estimado, con la ayuda de la IA y algunos cálculos matemáticos, basado en metrajes y descripciones generales.
+
+- Parametrizar componentes estándar o personalizados (muros, columnas, placas, etc.) y calcular automáticamente los materiales requeridos.
+
+- Registrar el uso diario de materiales desde un calendario interactivo, asociando cada movimiento al componente correspondiente.
+
+- Comparar el gasto real contra el presupuesto proyectado, visualizando diferencias mediante gráficos por etapa y globales.
+
+- Actualizar precios de materiales de forma manual o mediante IA, manteniendo el sistema alineado con el mercado.
+
+- Exportar presupuestos y reportes completos a Excel, con toda la trazabilidad necesaria para análisis externo o reuniones técnicas.
+
+Inclusive-Budget busca ayudar al jefe de obra con una herramienta simple, automatizada y útil para tomar mejores decisiones financieras, reducir errores y mantener el control total de los recursos desde el primer día.
 
 # Aplicaciones Similares 
 ### Quercusoft
