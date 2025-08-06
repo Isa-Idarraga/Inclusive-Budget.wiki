@@ -104,7 +104,82 @@ La plataforma permite:
 
 Inclusive-Budget busca ayudar al jefe de obra con una herramienta simple, automatizada y útil para tomar mejores decisiones financieras, reducir errores y mantener el control total de los recursos desde el primer día.
 
-# Aplicaciones Similares 
+# Aplicaciones Similares
+
+## 1. STACK
+
+- **🌐 Sitio web oficial**: [https://www.stackct.com](https://www.stackct.com)
+- **Tipo de software**: SaaS basado en la nube
+- **Descripción general**:  
+  STACK es una plataforma que permite realizar mediciones digitales (*takeoffs*) directamente desde planos en PDF o CAD, calcular cantidades de materiales y generar presupuestos rápidos y precisos con integración de catálogos de precios.
+
+- **Público objetivo**:  
+  Contratistas generales, subcontratistas, empresas de estimación de EE. UU. y Canadá, desde medianas hasta grandes.
+
+- **Modelo de precios**:  
+  Suscripción anual desde ~US $2 000, con escalabilidad por usuario y funciones.
+
+- **Tecnologías utilizadas (estimado)**:  
+  Aplicación web, tecnologías modernas frontend (React o similar), backend en la nube, carga de planos PDF, visualización vectorial.
+
+- **🟨 Diferenciador frente a nuestro sistema**:  
+  STACK se centra en la **digitalización y medición automática de planos** (takeoff digital), mientras que nuestro sistema se basa en **costos unitarios predefinidos** y control operativo de presupuestos por obra, sin análisis gráfico de planos.
+
+---
+
+## 2. Procore – Estimating Módulo
+
+- **🌐 Sitio web oficial**: [https://www.procore.com](https://www.procore.com)
+- **Tipo de software**: Plataforma ERP para construcción (modular)
+- **Descripción general**:  
+  Procore ofrece una suite completa para la gestión de proyectos de construcción, incluyendo planificación, presupuesto, compras, documentación, control de calidad y comunicación entre equipos. Su módulo de estimación permite crear presupuestos conectados a todo el ciclo de vida del proyecto.
+
+- **Público objetivo**:  
+  Grandes constructoras, empresas con proyectos complejos o múltiples frentes de obra simultáneos.
+
+- **Modelo de precios**:  
+  Precios personalizados según tamaño de la empresa y uso. Altamente escalable pero costoso para pymes.
+
+- **Tecnologías utilizadas (estimado)**:  
+  Backend robusto multi-módulo, acceso vía navegador, integraciones con ERPs contables, herramientas móviles y APIs.
+
+- **🟨 Diferenciador frente a nuestro sistema**:  
+  Procore es una **plataforma integral tipo ERP**, mientras que nuestro sistema se centra exclusivamente en **presupuestación técnica y control por obra**, siendo mucho más liviano y enfocado para empresas constructoras pequeñas o medianas.
+
+---
+
+## 3. Planyard
+
+- **🌐 Sitio web oficial**: [https://planyard.com](https://planyard.com)
+- **Tipo de software**: SaaS orientado a gestión de costos y proveedores
+- **Descripción general**:  
+  Planyard permite gestionar el presupuesto financiero de proyectos constructivos, controlando el avance real contra lo estimado, con flujos de aprobación de gastos, integración de facturas, proveedores y control de pagos.
+
+- **Público objetivo**:  
+  Contratistas generales de pequeña y mediana escala, particularmente en Europa.
+
+- **Modelo de precios**:  
+  Planes con prueba gratuita de 14 días. Tarifas accesibles, menores que plataformas ERP.
+
+- **Tecnologías utilizadas (estimado)**:  
+  Web moderna (probablemente React + Node o Django), acceso vía navegador, soporte para integración contable.
+
+- **🟨 Diferenciador frente a nuestro sistema**:  
+  Planyard se enfoca en el **control financiero y flujo de pagos**, mientras que nuestro sistema está enfocado en el **cálculo técnico del presupuesto** con base en **precios unitarios por actividad** y gestión de datos técnicos de obra.
+
+---
+
+## 🏗️ Comparación General
+
+| Aplicación   | Enfoque principal                              | Público objetivo            | Diferenciador frente a nuestro sistema |
+|--------------|------------------------------------------------|-----------------------------|----------------------------------------|
+| **STACK**    | Takeoff digital y estimaciones automáticas     | Subcontratistas, estimadores| Procesa planos digitalmente            |
+| **Procore**  | ERP completo para gestión de proyectos         | Grandes constructoras       | Módulo de presupuestos vinculado a ERP |
+| **Planyard** | Gestión financiera y control de gastos         | Contratistas pequeños/medios| Orientado a proveedores y facturación  |
+| **Nuestro sistema** | Presupuestos técnicos por costos unitarios | Constructoras medianas      | Ligero, técnico y enfocado en obra     |
+
+---
+ 
 ### Quercusoft
 <img width="1600" height="666" alt="image" src="https://github.com/user-attachments/assets/fc88eb0f-86d5-40d8-86a8-60721da9235f" />
 Quercusoft es un software especializado en presupuestos de obra que permite a profesionales de la construcción crear estimaciones de costos desde cero o usando plantillas existentes. Entre sus características principales se encuentran herramientas de análisis de precios unitarios con soporte para múltiples monedas, planificación de proyectos con diagramas de Gantt y flujo de caja, funciones de control de calidad que identifican recursos sin precio o análisis incompletos, y capacidades de trabajo colaborativo en red. El software también incluye opciones de personalización como factores y categorías customizables, además de ofrecer tutoriales y cursos en línea para facilitar el aprendizaje de sus usuarios.
