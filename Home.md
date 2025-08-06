@@ -185,10 +185,6 @@ Inclusive-Budget busca ayudar al jefe de obra con una herramienta simple, automa
 | **Nuestro sistema** | Presupuestos técnicos por costos unitarios | Constructoras medianas      | Ligero, técnico y enfocado en obra     |
 
 ---
- 
-### Quercusoft
-<img width="1600" height="666" alt="image" src="https://github.com/user-attachments/assets/fc88eb0f-86d5-40d8-86a8-60721da9235f" />
-Quercusoft es un software especializado en presupuestos de obra que permite a profesionales de la construcción crear estimaciones de costos desde cero o usando plantillas existentes. Entre sus características principales se encuentran herramientas de análisis de precios unitarios con soporte para múltiples monedas, planificación de proyectos con diagramas de Gantt y flujo de caja, funciones de control de calidad que identifican recursos sin precio o análisis incompletos, y capacidades de trabajo colaborativo en red. El software también incluye opciones de personalización como factores y categorías customizables, además de ofrecer tutoriales y cursos en línea para facilitar el aprendizaje de sus usuarios.
 
 # Publico Objetivo y Contexto
 
