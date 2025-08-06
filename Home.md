@@ -18,9 +18,8 @@ Su uso esta dirigido principalmente a constructores, ingenieros civiles, arquite
 - [Publico Objetivo y Contexto](#aplicaciones-similares)
 - [Proceso de Interacción ](#proceso-de-interacción)
 - [Story Mapping](#story-mapping)
-- [Backlog](#backlog)
-- [Dimensiones del Sistema y Requisitos No Funcionales](#Dimensiones-del-Sistema-y-Requisitos-No-Funcionales)
 - [Historias de usuario](#Historias-de-usuario)
+- [Backlog](#backlog)
 - [Pitch](Pitch)
 
 # Pitch
