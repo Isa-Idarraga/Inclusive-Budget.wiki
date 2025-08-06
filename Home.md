@@ -20,45 +20,45 @@ Su uso esta dirigido principalmente a constructores, ingenieros civiles, arquite
 - [Story Mapping](#story-mapping)
 - [Historias de usuario](#Historias-de-usuario)
 - [Backlog](#backlog)
-- [Pitch](Pitch)
+- [Pitch](Pitch-de-Inclusive-Budget+)
 
-# Pitch
+# Pitch de Inclusive Budget+
 
-“Inclusive Budget+: construyendo con inteligencia, presupuestando con precisión.”
+> **“Inclusive Budget+: construyendo con inteligencia, presupuestando con precisión.”**
 
-En Colombia, cerca del 70% de los constructores independientes aún realizan sus presupuestos manualmente, ya sea en hojas de cálculo básicas o incluso a papel y lápiz, sin herramientas que les permitan visualizar claramente costos, materiales o el avance de sus obras.
-Según un informe del DANE y datos recopilados por Camacol, esto contribuye a que más del 30% de los proyectos de construcción tipo vivienda presenten sobrecostos, retrasos o mala planificación.
+En Colombia, cerca del **70% de los constructores independientes aún realizan sus presupuestos manualmente**, ya sea en hojas de cálculo básicas o incluso a papel y lápiz, sin herramientas que les permitan visualizar claramente costos, materiales o el avance de sus obras.  
+Según el **DANE** y datos de **Camacol**, esto contribuye a que más del **30% de los proyectos de construcción tipo vivienda presenten sobrecostos, retrasos o mala planificación**.
 
-Por eso nace Inclusive Budget+, un aplicativo web diseñado especialmente para estimar los costos de una obra de construcción tipo casa, utilizando procesos típicos constructivos y análisis de precios unitarios.
+Por eso nace **Inclusive Budget+**, un **aplicativo web** diseñado especialmente para estimar los costos de una obra de construcción tipo casa, utilizando procesos típicos constructivos y análisis de precios unitarios.
 
-Esta herramienta permite:
+---
 
-Crear presupuestos automáticos con ayuda de inteligencia artificial.
+## ¿Qué permite Inclusive Budget+?
 
-Gestionar materiales con un control organizado del inventario.
-
-Registrar el avance diario de la obra y los gastos reales.
-
-Visualizar dashboards con métricas claras del proyecto.
+- Crear presupuestos automáticos con ayuda de **inteligencia artificial**.
+- Gestionar materiales con un control organizado del **inventario**.
+- Registrar el avance diario de la obra y los gastos reales.
+- Visualizar **dashboards** con métricas claras del proyecto.
 
 Y todo esto desde cualquier dispositivo con acceso a internet, sin depender de instalaciones locales ni conocimientos técnicos avanzados.
 
-Ahora, ¿qué nos diferencia realmente?
+---
 
-La mayoría de soluciones actuales en el mercado, como Quercusoft o Arquisoft Plus, están pensadas para grandes firmas y perfiles técnicos. Requieren infraestructura, conocimiento especializado, e incluso redes locales para operar.
-Inclusive Budget+, en cambio, está pensado para ser una herramienta ágil, amigable y adaptable.
+## ¿Qué nos diferencia?
 
-Nos diferenciamos porque no solo hacemos más fácil el trabajo, hacemos más inteligente el proceso constructivo:
+La mayoría de soluciones actuales en el mercado, como **Quercusoft** o **Arquisoft Plus**, están pensadas para grandes firmas y perfiles técnicos. Requieren infraestructura, conocimiento especializado e incluso redes locales para operar.
 
-Estimamos el costo con IA sin partir desde cero.
+**Inclusive Budget+**, en cambio, está pensado para ser una herramienta **ágil, amigable y adaptable**. Nos diferenciamos porque no solo hacemos más fácil el trabajo, **hacemos más inteligente el proceso constructivo**:
 
-Permitimos visualizar cómo se comporta el presupuesto frente al avance real.
+- Estimamos el costo con IA sin partir desde cero.
+- Permitimos visualizar cómo se comporta el presupuesto frente al avance real.
+- Automatizamos tareas y personalizamos procesos típicos de obra.
+- Creamos un sistema donde el constructor puede enfocarse en construir, y no en hacer cálculos.
 
-Automatizamos tareas y personalizamos procesos típicos de obra.
+---
 
-Creamos un sistema donde el constructor puede enfocarse en construir, y no en hacer cálculos.
+**Inclusive Budget+ democratiza el presupuesto de obra**, permitiendo que ingenieros, arquitectos, técnicos y constructores puedan tomar decisiones basadas en datos, sin complicaciones, sin errores, y con una herramienta que crece con su obra.
 
-Inclusive Budget+ democratiza el presupuesto de obra, permitiendo que ingenieros, arquitectos, técnicos y constructores puedan tomar decisiones basadas en datos, sin complicaciones, sin errores, y con una herramienta que crece con su obra.
 
 # Personas y roles
 
