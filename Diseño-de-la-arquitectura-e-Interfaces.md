@@ -69,7 +69,7 @@ Aca definimos las unidades de los materiales como metros, litros, etc.
 
 # Descripción de los componentes
 
-| **Capa**       | **Tecnología Sugerida**                                        |
+| **Capa**       | **Tecnología Usada**                                         |
 |----------------|----------------------------------------------------------------|
 | **Interfaz Web**| HTML + CSS                                                |
 | **FrontEnd**   | React y Next.js + Bootstrap                                    |
