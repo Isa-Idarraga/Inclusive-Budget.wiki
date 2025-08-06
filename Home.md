@@ -125,6 +125,8 @@ Inclusive-Budget busca ayudar al jefe de obra con una herramienta simple, automa
 - **🟨 Diferenciador frente a nuestro sistema**:  
   STACK se centra en la **digitalización y medición automática de planos** (takeoff digital), mientras que nuestro sistema se basa en **costos unitarios predefinidos** y control operativo de presupuestos por obra, sin análisis gráfico de planos.
 
+<img width="1894" height="974" alt="Captura de pantalla 2025-08-06 130558" src="https://github.com/user-attachments/assets/84d93a41-b217-4ea3-83ea-ebb4c67fa847" />
+
 ---
 
 ## 2. Procore – Estimating Módulo
@@ -146,6 +148,8 @@ Inclusive-Budget busca ayudar al jefe de obra con una herramienta simple, automa
 - **🟨 Diferenciador frente a nuestro sistema**:  
   Procore es una **plataforma integral tipo ERP**, mientras que nuestro sistema se centra exclusivamente en **presupuestación técnica y control por obra**, siendo mucho más liviano y enfocado para empresas constructoras pequeñas o medianas.
 
+<img width="1896" height="952" alt="Captura de pantalla 2025-08-06 130737" src="https://github.com/user-attachments/assets/8762a40c-858e-4c83-b7d2-9b98960de5b4" />
+
 ---
 
 ## 3. Planyard
@@ -166,6 +170,8 @@ Inclusive-Budget busca ayudar al jefe de obra con una herramienta simple, automa
 
 - **🟨 Diferenciador frente a nuestro sistema**:  
   Planyard se enfoca en el **control financiero y flujo de pagos**, mientras que nuestro sistema está enfocado en el **cálculo técnico del presupuesto** con base en **precios unitarios por actividad** y gestión de datos técnicos de obra.
+
+<img width="1893" height="972" alt="Captura de pantalla 2025-08-06 130826" src="https://github.com/user-attachments/assets/1039f71a-fae9-4777-9de0-34a9e64752e2" />
 
 ---
 
