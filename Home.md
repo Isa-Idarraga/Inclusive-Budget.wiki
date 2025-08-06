@@ -75,9 +75,9 @@ Link directo al miro: https://miro.com/welcomeonboard/WFd5NGZNYVBkaWtmWkFtN0lkdE
 | HU15   | [Eliminar materiales obsoletos del catálogo](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/20) |
 | HU16   | [Agregar nuevos materiales a la base de datos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/24) |
 | HU17   | [Registrar uso diario de materiales en calendario](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/18) |
-| HU18   | [Mostrar gráficos de presupuesto vs gasto real](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/16) |
-| HU19   | [Exportar datos e informes a Excel](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/14)         |
-| HU20   | [Consultar dashboards visuales del proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/12) |
+| HU18   | [Mostrar gráficos de presupuesto vs gasto real](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/24) |
+| HU19   | [Exportar datos e informes a Excel](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/18)         |
+| HU20   | [Consultar dashboards visuales del proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/16) |
 | HU21   | [Iniciar sesión con usuario y contraseña](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/14)    |
 
 
