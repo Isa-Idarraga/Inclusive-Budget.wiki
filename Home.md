@@ -78,7 +78,7 @@ Link directo al miro: https://miro.com/welcomeonboard/WFd5NGZNYVBkaWtmWkFtN0lkdE
 | HU18   | [Mostrar gráficos de presupuesto vs gasto real](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/16) |
 | HU19   | [Exportar datos e informes a Excel](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/14)         |
 | HU20   | [Consultar dashboards visuales del proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/12) |
-| HU21   | [Iniciar sesión con usuario y contraseña](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/25)    |
+| HU21   | [Iniciar sesión con usuario y contraseña](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/14)    |
 
 
 
