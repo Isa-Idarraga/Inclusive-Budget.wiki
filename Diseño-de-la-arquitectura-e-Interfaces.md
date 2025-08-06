@@ -123,7 +123,8 @@ Aca definimos las unidades de los materiales como metros, litros, etc.
 
 # Diagrama de Clases
 
-<img width="1446" height="823" alt="image" src="https://github.com/user-attachments/assets/8f885071-50e2-444f-b0a2-5b9fab82e59c" />
+<img width="1446" height="823" alt="image" src="https://github.com/user-attachments/assets/29e3e894-4303-4140-85a4-af76e7abe651" />
+
 
 
 # Descripción de los componentes
