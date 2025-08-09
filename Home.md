@@ -14,7 +14,6 @@ Su uso esta dirigido principalmente a constructores, ingenieros civiles, arquite
 - [Personas y roles](#personas-y-roles)
 - [Descripción del Problema](#descripción-del-problema)
 - [Solución](#solución)
-- [Glosario](#Glosario)
 - [Aplicaciones Similares](#aplicaciones-similares)
 - [Publico Objetivo y Contexto](#aplicaciones-similares)
 - [Proceso de Interacción ](#proceso-de-interacción)
@@ -104,45 +103,6 @@ La plataforma permite:
 - Exportar presupuestos y reportes completos a Excel, con toda la trazabilidad necesaria para análisis externo o reuniones técnicas.
 
 Inclusive-Budget busca ayudar al jefe de obra con una herramienta simple, automatizada y útil para tomar mejores decisiones financieras, reducir errores y mantener el control total de los recursos desde el primer día.
-
-# Glosario
-
-| Termino | Definición |
-| --- | --- |
-| **Presupuestos Automáticos** | Funcionalidad que permite generar estimaciones de costos de construcción de manera inmediata, usando IA y cálculos preconfigurados basados en metrajes y componentes estándar. |
-| **Gestión de Inventario** | Módulo para registrar, organizar y controlar la entrada y salida de materiales en cada proyecto, con trazabilidad por componente y etapa. |
-| **Registro de Avance** | Herramienta que documenta el progreso diario de la obra, asociando actividades y gastos reales para comparar contra el presupuesto inicial. |
-| **Dashboards Interactivos** | Visualizaciones gráficas que muestran métricas clave del proyecto, incluyendo comparaciones de costos, consumo de materiales y avance por etapa. |
-| **Administrador** | Usuario con acceso total al sistema, encargado de gestionar usuarios, roles, parametrización y mantenimiento general del aplicativo. |
-| **Jefe de Obra** | Usuario encargado de la gestión operativa del proyecto, incluyendo creación de presupuestos, control de inventario y registro del avance diario. |
-| **Gestor de Inventario** | Usuario responsable de registrar las entradas y salidas de materiales, mantener actualizados los niveles de stock y reportar necesidades de abastecimiento. |
-| **Autenticación Segura** | Sistema de acceso mediante usuario y contraseña encriptada, garantizando que solo personal autorizado pueda ingresar. |
-| **Control por Roles** | Restricciones de acceso que permiten a cada usuario ver y usar solo las funciones correspondientes a su rol en el sistema. |
-| **Exportación de Reportes** | Funcionalidad que permite descargar presupuestos, inventarios y avances en formatos como Excel para análisis externo o reuniones técnicas. |
-| **Respaldo y Recuperación** | Mecanismo que realiza copias de seguridad automáticas y permite restaurar datos en caso de fallos o errores. |
-| **Acceso Multiplataforma** | Posibilidad de usar el sistema desde PC, tablet o dispositivos móviles mediante un navegador web. |
-| **API (Interfaz de Programación de Aplicaciones)** | Conjunto de reglas y definiciones que permiten que diferentes sistemas o aplicaciones se comuniquen entre sí. |
-| **Frontend** | Parte visible y con la que interactúa el usuario en una aplicación web. |
-| **Backend** | Lógica y operaciones que se ejecutan en el servidor, gestionando datos y reglas del negocio. |
-| **Base de Datos** | Conjunto estructurado de datos que se almacena y gestiona digitalmente para su consulta y modificación. |
-| **SQL (Structured Query Language)** | Lenguaje para gestionar y consultar bases de datos relacionales. |
-| **NoSQL** | Tipo de base de datos no relacional, utilizada para almacenar datos no estructurados o con estructuras flexibles. |
-| **PostgreSQL** | Sistema de gestión de bases de datos relacional, de código abierto, conocido por su robustez y capacidad de manejar consultas complejas. |
-| **Next.js** | Framework de React para construir aplicaciones web optimizadas y renderizadas en el servidor. |
-| **React** | Biblioteca de JavaScript para construir interfaces de usuario interactivas y reactivas. |
-| **HTML (HyperText Markup Language)** | Lenguaje de marcado estándar para la creación de páginas web. |
-| **CSS (Cascading Style Sheets)** | Lenguaje para describir la apariencia y formato de un documento HTML. |
-| **Cloud Service (Servicio en la Nube)** | Recursos informáticos y de almacenamiento accesibles a través de internet. |
-| **Mockup** | Representación visual de la interfaz de usuario, que muestra el diseño y la disposición de elementos. |
-| **Prototipo** | Versión preliminar de un sistema o producto para probar funcionalidades y usabilidad. |
-| **Historia de Usuario** | Descripción breve de una funcionalidad desde el punto de vista del usuario final. |
-| **Backlog** | Lista priorizada de todas las tareas o funcionalidades pendientes en el desarrollo del sistema. |
-| **Sprint** | Periodo de tiempo definido (generalmente de 1 a 4 semanas) en el que el equipo desarrolla y entrega un conjunto de funcionalidades. |
-| **Scrum** | Metodología ágil de gestión de proyectos enfocada en entregas incrementales y colaborativas. |
-| **Product Owner** | Persona responsable de definir y priorizar las funcionalidades que debe desarrollar el equipo. |
-| **Scrum Master** | Rol encargado de garantizar que se sigan las prácticas ágiles y facilitar el trabajo del equipo. |
-| **Tester** | Persona encargada de verificar que el sistema funciona correctamente y no tiene errores. |
-| **Arquitecto de Software** | Persona que diseña la estructura técnica del sistema, asegurando escalabilidad, seguridad y eficiencia. |
 
 # Aplicaciones Similares
 
@@ -270,6 +230,16 @@ El proceso que llevamos a cabo para la elicitación de requisitos se centró pri
 
 Por otro lado, la base metodológica complementaria fue la observación del proceso actual que utilizan para elaborar presupuestos, realizado mediante hojas de cálculo de Excel. Esta observación nos permitió comprender el flujo actual, identificar limitaciones y puntos de dolor, y así justificar y orientar las mejoras y automatizaciones que el nuevo sistema debía incluir. Al combinar la perspectiva experta del Jefe de Obra con la evidencia práctica del método vigente, logramos un conjunto de requisitos coherente y alineado con la realidad operativa del cliente final.
 
+<img width="921" height="633" alt="image" src="https://github.com/user-attachments/assets/aa283f82-402d-4222-b90c-5eb04d609954" />
+<img width="921" height="612" alt="image" src="https://github.com/user-attachments/assets/ed7f3ff4-39dc-49b0-991d-b35ccee47045" />
+
+## Estimación de esfuerzo
+Para la gestión y planificación del trabajo, realizamos una clasificación detallada de las tareas asignándoles un "Size" basado en la estimación de horas de trabajo requeridas para su desarrollo. Nuestro pivote fue 1 hora, por lo que cada número asignado a una tarea representa la cantidad de horas aproximadas que estimamos que tardaría en completarse ese requerimiento. Esta medida nos permitió dimensionar el esfuerzo de manera clara y homogénea, facilitando una distribución equilibrada de las actividades en el cronograma del proyecto. Para asegurar la precisión y consenso en estas estimaciones, utilizamos la técnica de Poker Planning, que mediante la participación colaborativa del equipo permitió valorar cada historia de usuario o tarea y llegar a acuerdos fundamentados en la experiencia y conocimiento colectivo, reduciendo incertidumbres y mejorando la predictibilidad del proyecto.
+
+<img width="921" height="437" alt="image" src="https://github.com/user-attachments/assets/ad2e1a59-43bd-4027-9bff-409213a6e20f" />
+<img width="921" height="442" alt="image" src="https://github.com/user-attachments/assets/a4f3c7e9-3946-44d7-9138-4bb8924d9709" />
+<img width="921" height="436" alt="image" src="https://github.com/user-attachments/assets/b5fab4e2-47ac-4ffe-bf11-3927632086dd" />
+<img width="921" height="405" alt="image" src="https://github.com/user-attachments/assets/1e04371b-c07b-4b75-88ee-7adae7c01dab" />
 
 # Backlog
 link
