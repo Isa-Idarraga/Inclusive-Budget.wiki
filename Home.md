@@ -225,6 +225,10 @@ Link directo al miro: https://miro.com/welcomeonboard/WFd5NGZNYVBkaWtmWkFtN0lkdE
 | HU20   | [Consultar dashboards visuales del proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/16) |
 | HU21   | [Iniciar sesión con usuario y contraseña](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/14)    |
 
+## Elicitación de historias de requerimientos
+El proceso que llevamos a cabo para la elicitación de requisitos se centró principalmente en la interacción directa (mediante entrevista) con el Jefe de Obra, quien es el usuario principal y “todopoderoso” del aplicativo, además del cliente final. A través de entrevistas detalladas con él, pudimos captar con precisión su visión, necesidades, prioridades y expectativas para el sistema, asegurando que el diseño y funcionalidades respondieran fielmente a los objetivos reales y particulares del proyecto. Esta comunicación directa con quien tiene el conocimiento exacto permitió definir un marco claro y enfocado para el desarrollo.
+
+Por otro lado, la base metodológica complementaria fue la observación del proceso actual que utilizan para elaborar presupuestos, realizado mediante hojas de cálculo de Excel. Esta observación nos permitió comprender el flujo actual, identificar limitaciones y puntos de dolor, y así justificar y orientar las mejoras y automatizaciones que el nuevo sistema debía incluir. Al combinar la perspectiva experta del Jefe de Obra con la evidencia práctica del método vigente, logramos un conjunto de requisitos coherente y alineado con la realidad operativa del cliente final.
 
 
 # Backlog
