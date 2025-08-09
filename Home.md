@@ -217,13 +217,13 @@ Link directo al miro: https://miro.com/welcomeonboard/WFd5NGZNYVBkaWtmWkFtN0lkdE
 | HU12   | [Registrar gasto de materiales en obras](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/13)     |
 | HU13   | [Adjuntar fotos de comprobantes de compra](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/15)   |
 | HU14   | [Editar precios y datos de materiales](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/17)       |
-| HU15   | [Eliminar materiales obsoletos del catálogo](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/20) |
-| HU16   | [Agregar nuevos materiales a la base de datos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/24) |
-| HU17   | [Registrar uso diario de materiales en calendario](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/18) |
+| HU15   | [Eliminar materiales obsoletos del catálogo](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/26) |
+| HU16   | [Agregar materiales a la base de datos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/25) |
+| HU17   | [Registrar uso diario de materiales en calendario](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/20) |
 | HU18   | [Mostrar gráficos de presupuesto vs gasto real](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/24) |
 | HU19   | [Exportar datos e informes a Excel](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/18)         |
 | HU20   | [Consultar dashboards visuales del proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/16) |
-| HU21   | [Iniciar sesión con usuario y contraseña](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/14)    |
+| HU21   | [Iniciar sesión con usuario y contraseña](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/14)   |
 
 ## Elicitación de historias de requerimientos
 El proceso que llevamos a cabo para la elicitación de requisitos se centró principalmente en la interacción directa (mediante entrevista) con el Jefe de Obra, quien es el usuario principal y “todopoderoso” del aplicativo, además del cliente final. A través de entrevistas detalladas con él, pudimos captar con precisión su visión, necesidades, prioridades y expectativas para el sistema, asegurando que el diseño y funcionalidades respondieran fielmente a los objetivos reales y particulares del proyecto. Esta comunicación directa con quien tiene el conocimiento exacto permitió definir un marco claro y enfocado para el desarrollo.
