@@ -238,7 +238,7 @@ diagrama de flujo
 ![inclusive-Storymapping](https://github.com/user-attachments/assets/02b559a4-abc9-4276-884e-f6ff3fccd603)
 
 
-Link directo al miro: https://miro.com/welcomeonboard/WFd5NGZNYVBkaWtmWkFtN0lkdEtUTGNTcEMxOHVUU2pERmFNYm1uS1lXM0xSOVBUZE9naStDQ1pXcHdRcFNQN1Rsem9hRWFwc0tNTmhrWWtaYk5uTjJjY2YxU2xzTnJ2MlhyQ25VcWpzTkt2QWcvNGhhblU0RjQ5M2hBN0NqSUNyVmtkMG5hNDA3dVlncnBvRVB2ZXBnPT0hdjE=?share_link_id=712840645933
+Link directo al [miro](https://miro.com/welcomeonboard/WFd5NGZNYVBkaWtmWkFtN0lkdEtUTGNTcEMxOHVUU2pERmFNYm1uS1lXM0xSOVBUZE9naStDQ1pXcHdRcFNQN1Rsem9hRWFwc0tNTmhrWWtaYk5uTjJjY2YxU2xzTnJ2MlhyQ25VcWpzTkt2QWcvNGhhblU0RjQ5M2hBN0NqSUNyVmtkMG5hNDA3dVlncnBvRVB2ZXBnPT0hdjE=?share_link_id=712840645933)
 
 # Historias de usuario
 
@@ -274,5 +274,4 @@ Por otro lado, la base metodológica complementaria fue la observación del proc
 
 
 # Backlog
-link
-
+link al [backlog](https://github.com/users/Isa-Idarraga/projects/2)
