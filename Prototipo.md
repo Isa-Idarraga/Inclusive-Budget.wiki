@@ -11,7 +11,7 @@ _isa
 |---|---|
 | **Criterio de Aceptación** | Dado que soy un Jefe de obra y me encuentro en el panel de proyectos, Cuando hago clic en el botón "Crear nuevo proyecto", Entonces el sistema me muestra un formulario con campos obligatorios para nombre, ubicación y descripción del proyecto. |
 | **Escenario** | Creación de nuevo proyecto |
-| **Pasos de Prueba** | 1. Navegar a la página de inicio<br>2. Hacer clic en "Iniciar!!" para nuevo proyecto<br>3. Verificar formulario en /nuevo-proyecto<br>4. Revisar campos disponibles<br>5. Probar funcionalidad "Calcular presupuesto" |
+| **Pasos de Prueba** | 1. Navegar a la página de [inicio](https://iidarraga7.wixsite.com/inclusivebudget/inicio)<br>2. Hacer clic en "Iniciar!!" para nuevo proyecto<br>3. Verificar formulario en [nuevo proyecto](https://iidarraga7.wixsite.com/inclusivebudget/nuevo-proyecto)<br>4. Revisar campos disponibles<br>5. Probar funcionalidad "Calcular presupuesto" |
 | **Resultado Esperado** | Formulario con campos obligatorios para nombre proyecto, dirección, descripción y medidas técnicas |
 | **Resultado Real** | El mockup presenta un formulario completo con 9 campos: nombre proyecto, dirección ubicación, descripción, metros² construidos, metros² exteriores, número de columnas, metros² de paredes, metros² de ventanas, número de puertas y altura de puertas. Incluye botón "Calcular presupuesto" |
 | **Aprobado/Rechazado** | **Aprobado** |
