@@ -5,5 +5,4 @@ _isa
 
 # Prueba de prototipo 
 - casos de prueba iniciales, indicar si el usuario lo acepta 
-
-_isa_
+....
