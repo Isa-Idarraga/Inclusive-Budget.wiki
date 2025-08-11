@@ -258,8 +258,6 @@ Ambos perfiles colaboran para asegurar un manejo eficiente, preciso y controlado
 
 - Infraestructura de servidores, ya sea en la nube o locales, que alojan y garantizan la disponibilidad, seguridad y desempeño del aplicativo y su base de datos.
 
-Esta arquitectura tecnológica asegura un flujo de trabajo seguro y eficiente que responde a las necesidades de los usuarios, soportando las funciones clave del proyecto desde un marco robusto, flexible y alineado con las mejores prácticas de desarrollo y seguridad.
-
 # Proceso de Interacción 
 diagrama de flujo
 
