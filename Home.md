@@ -274,4 +274,4 @@ Por otro lado, la base metodológica complementaria fue la observación del proc
 
 
 # Backlog
-Link al [backlog](https://github.com/users/Isa-Idarraga/projects/2)
+Link al [Backlog](https://github.com/users/Isa-Idarraga/projects/2)
