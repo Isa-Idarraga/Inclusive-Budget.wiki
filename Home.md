@@ -215,7 +215,7 @@ Inclusive-Budget busca ayudar al jefe de obra con una herramienta simple, automa
 
 ---
 
-## 🏗️ Comparación General
+## Comparación General
 
 | Aplicación   | Enfoque principal                              | Público objetivo            | Diferenciador frente a nuestro sistema |
 |--------------|------------------------------------------------|-----------------------------|----------------------------------------|
