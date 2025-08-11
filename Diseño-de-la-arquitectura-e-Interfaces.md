@@ -145,7 +145,3 @@ Aca definimos las unidades de los materiales como metros, litros, etc.
 # Diagrama de componentes 
 <img width="1584" height="1287" alt="image" src="https://github.com/user-attachments/assets/87ca74fe-117a-4013-9d02-874c27c9c4d9" />
 
-<<<<<<< HEAD
-=======
-
->>>>>>> 10ba4b9ed641817bc4582750e823076c9f55cfa2
