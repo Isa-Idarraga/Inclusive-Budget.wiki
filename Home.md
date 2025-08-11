@@ -228,6 +228,8 @@ Inclusive-Budget busca ayudar al jefe de obra con una herramienta simple, automa
 
 # Publico Objetivo y Contexto
 
+<img width="463" height="794" alt="image" src="https://github.com/user-attachments/assets/eebcab9b-a028-4b83-a0ec-b0dbaa38ee19" />
+
 ## Público objetivo
 El sistema está diseñado principalmente para dos tipos de usuarios con roles claramente diferenciados:
 
