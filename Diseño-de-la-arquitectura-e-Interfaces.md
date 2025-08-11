@@ -37,7 +37,7 @@ El sistema también considera requerimientos clave que complementan las funciona
 - Si las credenciales son incorrectas, el sistema bloquea el acceso e informa al usuario.
 - **Relacionado con:** HU21
 
-#### [RNF03 – Control de acceso por roles](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/22)
+[RNF03 – Control de acceso por roles](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/22)
 - Según su rol (Administrador, Jefe de Obra o Gestor de Inventario), los usuarios acceden únicamente a los módulos que les corresponde.
 - Las funciones del sistema se ocultan o bloquean automáticamente si no están permitidas, previniendo accesos indebidos.
 - **Relacionado con:** HU3, HU13, HU16
