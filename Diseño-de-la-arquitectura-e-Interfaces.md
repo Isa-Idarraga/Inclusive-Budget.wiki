@@ -1,5 +1,29 @@
 # Alcance
-- alcance del mvp con respecto a la solución completa planteada
+## Alcance del MVP vs. Solución Completa
+
+El **MVP** está pensado como la base funcional del sistema de gestión de obras, con las herramientas mínimas necesarias para que la empresa pueda trabajar de forma operativa desde el primer día.  
+La idea es validar procesos, recibir retroalimentación de los usuarios y detectar ajustes antes de escalar a la solución final.
+
+### Alcance del MVP
+- **Gestión de proyectos**: creación, seguimiento y cierre de obras con datos básicos (fechas, estado, responsable).
+- **Inventario**: control de entradas y salidas de materiales, con stock disponible en tiempo real.
+- **Presupuestos y cotizaciones**: cálculo de costos por obra y generación de cotizaciones simples.
+- **Mano de obra**: registro básico de personal asignado a cada proyecto.
+- **Control de gastos**: registro y categorización de gastos asociados a cada obra.
+- **Reportes iniciales**: informes simples sobre inventario, costos y estado de proyectos.
+- **Accesibilidad web**: acceso desde cualquier dispositivo con conexión a internet.
+- **Seguridad básica**: autenticación de usuarios y roles limitados (admin y usuario estándar).
+
+### Solución Completa
+La versión final incorporará funcionalidades avanzadas, integraciones y optimizaciones que expanden el alcance inicial:
+- **IA y analítica avanzada**: estimaciones de costos, predicción de sobrecostos y optimización de recursos.
+- **Dashboards personalizables**: métricas clave adaptadas a cada rol de usuario.
+- **Gestión avanzada de roles y permisos**: control granular para diferentes perfiles.
+- **Módulo de auditorías**: registro detallado de cambios, con trazabilidad completa.
+- **Alertas y notificaciones inteligentes**: recordatorios y avisos basados en eventos y KPIs.
+
+**En resumen:** el MVP se enfoca en operar de manera segura y funcional con lo básico, mientras que la solución completa busca llevar la gestión de obras al siguiente nivel con inteligencia, automatización e integración total.
+
 
 # Dimensiones del sistema
 
