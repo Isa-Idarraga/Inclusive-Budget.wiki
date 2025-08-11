@@ -263,6 +263,9 @@ Ambos perfiles colaboran para asegurar un manejo eficiente, preciso y controlado
 # Proceso de Interacción 
 Link Diagrama de flujo: https://drive.google.com/file/d/1juzq-AurHfOrQw8X2maO2fyUkZmfvm0z/view?usp=sharing
 
+<img width="9096" height="2988" alt="inclusive budget diagrama de flujo" src="https://github.com/user-attachments/assets/01ba9139-41d4-4cad-aa34-d0bf8ce94d79" />
+
+
 # Story Mapping
 
 
