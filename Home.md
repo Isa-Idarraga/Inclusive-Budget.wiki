@@ -215,7 +215,7 @@ Inclusive-Budget busca ayudar al jefe de obra con una herramienta simple, automa
 
 ---
 
-## 🏗️ Comparación General
+## Comparación General
 
 | Aplicación   | Enfoque principal                              | Público objetivo            | Diferenciador frente a nuestro sistema |
 |--------------|------------------------------------------------|-----------------------------|----------------------------------------|
@@ -270,8 +270,17 @@ Link directo al [miro](https://miro.com/welcomeonboard/WFd5NGZNYVBkaWtmWkFtN0lkd
 ## Elicitación de historias de requerimientos
 El proceso que llevamos a cabo para la elicitación de requisitos se centró principalmente en la interacción directa (mediante entrevista) con el Jefe de Obra, quien es el usuario principal y “todopoderoso” del aplicativo, además del cliente final. A través de entrevistas detalladas con él, pudimos captar con precisión su visión, necesidades, prioridades y expectativas para el sistema, asegurando que el diseño y funcionalidades respondieran fielmente a los objetivos reales y particulares del proyecto. Esta comunicación directa con quien tiene el conocimiento exacto permitió definir un marco claro y enfocado para el desarrollo.
 
+<img width="921" height="633" alt="image" src="https://github.com/user-attachments/assets/167f273d-75ee-4376-a1dc-e538c2b64f93" />
+
 Por otro lado, la base metodológica complementaria fue la observación del proceso actual que utilizan para elaborar presupuestos, realizado mediante hojas de cálculo de Excel. Esta observación nos permitió comprender el flujo actual, identificar limitaciones y puntos de dolor, y así justificar y orientar las mejoras y automatizaciones que el nuevo sistema debía incluir. Al combinar la perspectiva experta del Jefe de Obra con la evidencia práctica del método vigente, logramos un conjunto de requisitos coherente y alineado con la realidad operativa del cliente final.
+
+## Estimación de tamaño y esfuerzo
+Para la gestión y planificación del trabajo, realizamos una clasificación detallada de las tareas asignándoles un "Size" basado en la estimación de horas de trabajo requeridas para su desarrollo. Nuestro pivote fue 1 hora, por lo que cada número asignado a una tarea representa la cantidad de horas aproximadas que estimamos que tardaría en completarse ese requerimiento. Esta medida nos permitió dimensionar el esfuerzo de manera clara y homogénea, facilitando una distribución equilibrada de las actividades en el cronograma del proyecto. Para asegurar la precisión y consenso en estas estimaciones, utilizamos la técnica de Poker Planning, que mediante la participación colaborativa del equipo permitió valorar cada historia de usuario o tarea y llegar a acuerdos fundamentados en la experiencia y conocimiento colectivo, reduciendo incertidumbres y mejorando la predictibilidad del proyecto.
+
+<img width="921" height="552" alt="image" src="https://github.com/user-attachments/assets/72a9e2d9-ebb4-4d67-b10d-68c0039240c7" />
+<img width="921" height="442" alt="image" src="https://github.com/user-attachments/assets/62815279-61b7-475b-9979-352de50ca753" />
+<img width="921" height="405" alt="image" src="https://github.com/user-attachments/assets/90d98f11-40fd-48e6-a611-786b0329d2b5" />
 
 
 # Backlog
-link al [backlog](https://github.com/users/Isa-Idarraga/projects/2)
+Link al [Backlog](https://github.com/users/Isa-Idarraga/projects/2)

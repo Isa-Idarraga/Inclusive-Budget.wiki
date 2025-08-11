@@ -6,7 +6,7 @@
 
 ## Resumen de Reuniones Realizadas
 
-Durante el Sprint 0 se realizaron **5 reuniones** (3 con equipo, 2 con cliente) para definir el producto y cumplir con los entregables establecidos:
+Durante el Sprint 0 se realizaron **4 reuniones** (2 con equipo, 2 con cliente) más coordinación continua vía WhatsApp para definir el producto y cumplir con los entregables establecidos:
 
 ---
 
@@ -16,7 +16,6 @@ Durante el Sprint 0 se realizaron **5 reuniones** (3 con equipo, 2 con cliente) 
 - **Fecha:** Lunes 4 de agosto de 2025
 - **Tipo de ceremonia:** Reunión inicial con cliente / Elicitación de requerimientos
 - **Participantes:** [Equipo completo + Cliente]
-- **Duración:** [1.5 horas]
 - **Modalidad:** [Virtual]
 
 ### Objetivos de la Reunión
@@ -40,41 +39,40 @@ Durante el Sprint 0 se realizaron **5 reuniones** (3 con equipo, 2 con cliente) 
 - Próximos pasos para el desarrollo del Sprint 0
 
 ### Evidencia
-[reunion 1](./fotos/reunion%1%p2.jpg)
+![reunion 1](./fotos/reunion1p2.jpg)
 
 ---
 
-## 2. Reunión de Equipo - Desarrollo de Requisitos - Martes 5 de Agosto 2025
+## 2. Coordinación de Equipo vía WhatsApp - Martes 5 de Agosto 2025
 
 ### Información General
 - **Fecha:** Martes 5 de agosto de 2025
-- **Tipo de ceremonia:** Daily Scrum / Sesión de trabajo interno
+- **Tipo de ceremonia:** Coordinación asíncrona del equipo
 - **Participantes:** [Equipo completo - agregar nombres]
-- **Duración:** [Agregar duración]
-- **Modalidad:** [Presencial/Virtual]
+- **Modalidad:** Mensajería grupal (WhatsApp)
 
-### Objetivos de la Reunión
-- Revisar y documentar requisitos funcionales
-- Desarrollar diagramas del sistema
-- Avanzar en la definición técnica del producto
-- Preparar material para validación con cliente
+### Objetivos de la Coordinación
+- Revisar y asignar desarrollo de requisitos funcionales
+- Coordinar elaboración de diagramas del sistema
+- Definir responsabilidades para avance del Sprint 0
+- Organizar próxima reunión con cliente
 
-### Temas Tratados
-- Análisis detallado de requisitos funcionales identificados
-- Elaboración de diagramas (contexto, flujo, arquitectura)
-- Definición del modelado del dominio
-- Revisión de antecedentes y competencia
-- Inicio del desarrollo de mockups/prototipos
+### Temas Coordinados
+- Distribución de tareas para requisitos funcionales
+- Asignación de responsables para diagramas específicos
+- Avances individuales en componentes del proyecto
+- Coordinación para reunión del miércoles con cliente
+- Definición de mockups a desarrollar
 
 ### Decisiones Tomadas
-- Requisitos funcionales priorizados y documentados
-- Diagramas del sistema completados
-- Tecnologías definidas para la arquitectura
-- Plan de desarrollo de prototipos
-- Preparación para presentación al cliente
+- Responsabilidades específicas asignadas por WhatsApp
+- Cronograma de entregas internas establecido
+- Preparación coordinada para presentación al cliente
+- Plan de desarrollo de prototipos definido
 
 ### Evidencia
-*[Adjuntar foto de la reunión del martes 5 de agosto]*
+![segumiento](./fotos/CapturaP21.png)
+![segumiento](./fotos/CapturaP22.png)
 
 ---
 
@@ -84,7 +82,6 @@ Durante el Sprint 0 se realizaron **5 reuniones** (3 con equipo, 2 con cliente) 
 - **Fecha:** Miércoles 6 de agosto de 2025
 - **Tipo de ceremonia:** Sprint Review preliminar / Validación de mockup
 - **Participantes:** [Equipo completo + Cliente]
-- **Duración:** [Reunión breve - agregar duración específica]
 - **Modalidad:** [Presencial/Virtual]
 
 ### Objetivos de la Reunión
@@ -107,7 +104,7 @@ Durante el Sprint 0 se realizaron **5 reuniones** (3 con equipo, 2 con cliente) 
 - Agenda para sesión formal de aceptación
 
 ### Evidencia
-*[Adjuntar foto de la reunión del miércoles 6 de agosto]*
+![reunion 2](./fotos/reunion2P2.jpg)
 
 ---
 
@@ -116,9 +113,8 @@ Durante el Sprint 0 se realizaron **5 reuniones** (3 con equipo, 2 con cliente) 
 ### Información General
 - **Fecha:** Sábado 9 de agosto de 2025
 - **Tipo de ceremonia:** Prueba de Aceptación Formal de Prototipo
-- **Participantes:** [Tu nombre] + Cliente
-- **Duración:** [Agregar duración]
-- **Modalidad:** [Presencial/Virtual]
+- **Participantes:** isabella idarraga + Cliente
+- **Modalidad:** [Presencial]
 
 ### Objetivos de la Reunión
 - Realizar pruebas formales de aceptación del mockup
@@ -140,7 +136,7 @@ Durante el Sprint 0 se realizaron **5 reuniones** (3 con equipo, 2 con cliente) 
 - **Próximos pasos:** [Definir expectativas para Sprint 1]
 
 ### Evidencia
-*[Adjuntar foto de la sesión con el cliente del sábado 9 de agosto]*
+
 
 ---
 
@@ -149,9 +145,8 @@ Durante el Sprint 0 se realizaron **5 reuniones** (3 con equipo, 2 con cliente) 
 ### Información General
 - **Fecha:** Sábado 9 de agosto de 2025
 - **Tipo de ceremonia:** Sprint Retrospective + Sprint 1 Planning
-- **Participantes:** [Equipo completo - agregar nombres]
-- **Duración:** [Agregar duración]
-- **Modalidad:** [Presencial/Virtual]
+- **Participantes:** [Equipo completo]
+- **Modalidad:** [Virtual]
 
 ### Objetivos de la Reunión
 - Revisar detalles finales del Sprint 0
@@ -174,20 +169,20 @@ Durante el Sprint 0 se realizaron **5 reuniones** (3 con equipo, 2 con cliente) 
 - Metodología y ceremonias establecidas para Sprint 1
 
 ### Evidencia
-*[Adjuntar foto de la reunión del sábado 9 de agosto]*
+![reunion 2](./fotos/reunion3p2.jpg)
 
 ---
 
 ## Resumen de Cumplimiento
 
-| Entregable | Estado | Responsable | Fecha Completado |
-|------------|---------|-------------|------------------|
-| Repositorios creados | Completado | [Nombre] | [Fecha] |
-| Acuerdos con cliente | Completado | [Nombre] | 04/08/2025 |
-| Evidencias ceremonias | Completado | Equipo | 09/08/2025 |
-| Definición del producto | Completado | [Nombre] | [Fecha] |
-| Diseño arquitectura | Completado | [Nombre] | [Fecha] |
-| Interfaces/Prototipos | Completado | [Nombre] | 09/08/2025 |
+| Entregable | Estado | 
+|------------|---------|
+| Repositorios creados | Completado | 
+| Acuerdos con cliente | Completado |
+| Evidencias ceremonias | Completado |
+| Definición del producto | Completado | 
+| Diseño arquitectura | Completado | 
+| Interfaces/Prototipos | Completado |
 
 ---
 
@@ -204,5 +199,3 @@ Durante estas reuniones se generaron los siguientes artefactos:
 - Plan detallado para Sprint 1
 
 ---
-
-**Nota:** Todas las reuniones fueron documentadas con fotografías como evidencia de participación del equipo y cliente. Se mantuvieron registros detallados de decisiones tomadas y feedback recibido para futuras consultas.
