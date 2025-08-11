@@ -146,7 +146,7 @@ Inclusive-Budget busca ayudar al jefe de obra con una herramienta simple, automa
 
 # Aplicaciones Similares
 
-## 1. STACK
+**1. STACK**
 
 - **🌐 Sitio web oficial**: [https://www.stackct.com](https://www.stackct.com)
 - **Tipo de software**: SaaS basado en la nube
@@ -169,7 +169,7 @@ Inclusive-Budget busca ayudar al jefe de obra con una herramienta simple, automa
 
 ---
 
-## 2. Procore – Estimating Módulo
+**2. Procore – Estimating Módulo**
 
 - **🌐 Sitio web oficial**: [https://www.procore.com](https://www.procore.com)
 - **Tipo de software**: Plataforma ERP para construcción (modular)
@@ -192,7 +192,7 @@ Inclusive-Budget busca ayudar al jefe de obra con una herramienta simple, automa
 
 ---
 
-## 3. Planyard
+**3. Planyard**
 
 - **🌐 Sitio web oficial**: [https://planyard.com](https://planyard.com)
 - **Tipo de software**: SaaS orientado a gestión de costos y proveedores
