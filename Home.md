@@ -261,7 +261,7 @@ Ambos perfiles colaboran para asegurar un manejo eficiente, preciso y controlado
 - Infraestructura de servidores, ya sea en la nube o locales, que alojan y garantizan la disponibilidad, seguridad y desempeño del aplicativo y su base de datos.
 
 # Proceso de Interacción 
-<img width="9096" height="2988" alt="inclusive budget diagrama de flujo" src="https://github.com/user-attachments/assets/b2fca3be-9d9e-4ce9-9b89-9a2d91cc3b28" />
+Link Diagrama de flujo: https://drive.google.com/file/d/1juzq-AurHfOrQw8X2maO2fyUkZmfvm0z/view?usp=sharing
 
 # Story Mapping
 
