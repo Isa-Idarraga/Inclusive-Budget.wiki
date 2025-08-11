@@ -228,6 +228,37 @@ Inclusive-Budget busca ayudar al jefe de obra con una herramienta simple, automa
 
 # Publico Objetivo y Contexto
 
+## Público objetivo
+El sistema está diseñado principalmente para dos tipos de usuarios con roles claramente diferenciados:
+
+### Jefe de obra (Administrador):
+Usuario principal y cliente final, responsable de la gestión integral de los proyectos de construcción. Supervisa la creación y parametrización de presupuestos, asignación de mano de obra, control del gasto diario y avance de obra, así como la validación y análisis de reportes. Este perfil requiere acceso total al sistema para administrar y supervisar todas las áreas funcionales.
+
+### Gestor de Inventario:
+Especialista en la gestión y control de materiales e inventarios. Se encarga de registrar entradas y salidas de materiales, actualización de stocks y precios, y manejo de comprobantes físicos y digitales relacionados con compras y consumos. Su acceso se limita exclusivamente a la gestión de inventarios para mantener el enfoque en sus funciones y preservar la seguridad de la información.
+
+Ambos perfiles colaboran para asegurar un manejo eficiente, preciso y controlado de los recursos y procesos de cada proyecto.
+
+## Sistemas de software y hardware que interactuarán
+### Sistemas de software:
+
+- Aplicación web construida sobre el framework Django, que provee el sistema de autenticación, gestión segura de usuarios y control de acceso con cuentas creadas y administradas directamente por el equipo de desarrollo.
+
+- Base de datos relacional para almacenar toda la información relacionada con proyectos, materiales, presupuestos, mano de obra e inventarios.
+
+- Integración con APIs de inteligencia artificial (probablemente OpenAI u otras similares) para la generación automática de presupuestos preliminares, sugerencias inteligentes de componentes y comparativas de materiales.
+
+- Módulos para exportación de datos en formatos compatibles con herramientas externas, como archivos Excel, que facilitan el análisis y presentación de información.
+
+### Sistemas de hardware:
+
+- Equipos de escritorio, laptops o tablets con acceso a un navegador web moderno que permitan a los usuarios (Jefe de obra y Gestor de Inventario) operar el sistema desde diferentes ubicaciones.
+
+- Dispositivos móviles o cámaras para la toma y carga de imágenes de comprobantes y documentaciones necesarias para respaldos y auditorías.
+
+- Infraestructura de servidores, ya sea en la nube o locales, que alojan y garantizan la disponibilidad, seguridad y desempeño del aplicativo y su base de datos.
+
+Esta arquitectura tecnológica asegura un flujo de trabajo seguro y eficiente que responde a las necesidades de los usuarios, soportando las funciones clave del proyecto desde un marco robusto, flexible y alineado con las mejores prácticas de desarrollo y seguridad.
 
 # Proceso de Interacción 
 diagrama de flujo
