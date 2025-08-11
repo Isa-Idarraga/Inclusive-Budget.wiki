@@ -1,4 +1,4 @@
-> Bienvenido a la wiki del Presupuestador-Inclusive!
+> Bienvenido a la wiki de Inclusive-Budget!
 
 ![Logo inclusive](./fotos/Logo%20Inclusive.png.PNG)
 
