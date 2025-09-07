@@ -1,6 +1,44 @@
 # Plan de Negocio Inclusive-Budget
 
+### Tabla de contenido
+1. [Resumen ejecutivo](#resumen-ejecutivo)
+    - [Descripción de negocio](#descripción-de-negocio)
+    - [Fundadores/Equipo de gestión](#fundadoresequipo-de-gestión)
+    - [Productos/Servicios](#productosservicios)
+    - [Mercado Objetivo](#mercado-objetivo)
+    - [Competencia](#competencia)
+    - [Objetivos a corto y largo plazo](#objetivos-a-corto-y-largo-plazo)
+2. [Descripción del negocio](#descripción-del-negocio)
+    - [Historia y antecedentes](#historia-y-antecedentes)
+    - [Misión y visión](#misión-y-visión)
+    - [Valores](#valores)
+3. [Analisis de maercado](#análisis-del-mercado)
+    - [Investigación de mercado](#investigación-de-mercado)
+    - [Segmentación del mercado](#segmentación-del-mercado)
+    - [Clientes objetivo](#clientes-objetivo)
+    - [Análisis de competencia](#análisis-de-competencia)
+4. [Produco o Sericio](#producto-o-servicio)
+    - [Descripción del producto/Servicio](#descripción-del-productoservicio)
+    - [Propuesta de valor](#propuesta-de-valor)
+    - [Ciclo de vida del producto](#ciclo-de-vida-del-producto)
+5. [Implementación](#implementación)
+    - [Cronograma](#cronograma)
+    - [Hitos clave](#hitos-clave)
+    - [Recursos necesarios](#recursos-necesarios)
+
 ## Resumen Ejecutivo
+### Descripción de negocio
+
+### Fundadores/Equipo de gestión
+
+### Productos/Servicios
+
+### Mercado Objetivo
+
+### Competencia
+
+### Objetivos a corto y largo plazo
+
 
 ## Descripción del Negocio
 ### Historia y Antecedentes
@@ -27,7 +65,24 @@ El proyecto se fundamenta en los siguientes valores:
 
 
 ## Análisis del Mercado
+### Investigación de mercado
+
+### Segmentación del mercado
+
+### Clientes objetivo
+
+### Análisis de competencia
  
 ## Producto o Servicio
+### Descripción del producto/Servicio
+
+### Propuesta de valor
+
+### Ciclo de vida del producto
 
 ## Implementación
+### Cronograma
+
+### Hitos clave
+
+### Recursos necesarios
