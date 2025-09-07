@@ -29,16 +29,83 @@
 ## Resumen Ejecutivo
 ### Descripción de negocio
 
+Presupuestador Inclusive es una plataforma web diseñada para transformar la gestión presupuestal en proyectos de construcción en Colombia.  
+El sistema centraliza la planeación de costos, el control de materiales, la gestión de trabajadores y el seguimiento de compras en un entorno digital accesible y confiable.  
+Su propósito es **reducir la improvisación financiera en obra, optimizar el uso de recursos y ofrecer información en tiempo real**, resolviendo un problema crítico en constructoras pequeñas y medianas que hoy dependen de hojas de cálculo, llamadas y procesos informales.
+
+
+---
 ### Fundadores/Equipo de gestión
+
+- **Isabella Idárraga (Scrum Master / UX):** Lidera la gestión ágil y la experiencia de usuario, asegurando que la plataforma sea intuitiva y cumpla con los objetivos de negocio.  
+- **Juan José Rodríguez (Arquitectura / Tester):** Responsable de la arquitectura del sistema y de la validación de calidad mediante pruebas funcionales.  
+- **Juan Esteban Alzate (Programador / Pruebas):** Encargado del desarrollo de funcionalidades backend y apoyo en la ejecución de pruebas.  
+- **Thomas Buitrago (Programador / Bases de Datos):** Diseña y administra la base de datos, implementando los CRUD y las validaciones de insumos.  
+- **Samuel Deossa (Diseñador / UX):** Apoya en el diseño visual e interacción del sistema, garantizando una experiencia de usuario consistente y atractiva.  
+
+La complementariedad de roles permite abordar el proyecto desde el diseño y usabilidad hasta la arquitectura, programación y pruebas, asegurando un producto robusto y enfocado en el usuario final.
+
+
+---
 
 ### Productos/Servicios
 
+Presupuestador Inclusive ofrece:  
+- **Gestión de Proyectos:** Creación y control presupuestal desde el inicio de la obra.  
+- **Control de Materiales:** Registro, actualización y validación de insumos en tiempo real.  
+- **Cálculo Detallado de Elementos:** Estimación de costos para componentes específicos (ej. columnas, muros, cimientos).  
+- **Gestión de Trabajadores:** Registro de personal y asignación de funciones y roles.  
+- **Control Diario en Obra:** Seguimiento de consumo de materiales y avances por día.  
+- **Compras Inteligentes:** Registro de compras asociadas al inventario y actualización automática de costos.  
+- **Chatbot Asistente:** Responde consultas rápidas sobre materiales, proyectos o compras mediante conexión directa a la base de datos.  
+- **Dashboards Interactivos:** Paneles de control con visualización de información y calendario de actividades.  
+
+---
+
 ### Mercado Objetivo
+
+- Constructoras pequeñas y medianas que buscan un control presupuestal eficiente.  
+- Jefes de obra y gestores de inventario que hoy dependen de hojas de cálculo y procesos manuales.  
+- Contratistas independientes que necesitan optimizar recursos y reducir errores financieros.  
+- Empresas que desean digitalizar la gestión de proyectos sin recurrir a software empresarial complejo o costoso.  
+
+---
 
 ### Competencia
 
+Presupuestador Inclusive se diferencia de plataformas internacionales como **Procore, Buildertrend y Sienge**, que son robustas pero poco accesibles y con menor enfoque en cálculos de detalle.  
+
+### Presupuestador Inclusive vs Competitors: Strengths & Weaknesses
+Feature                                               | Presupuestador Inclusive | Procore | Buildertrend | Sienge
+----------------------------------------------------- | ------------------------- | ------- | ------------ | ------
+Cálculo automático de presupuesto                      | ✅ Sí                   | ✅ Sí   | ✅ Sí        | ✅ Sí
+Gestión simple de materiales                           | ✅ Sí                   | ✅ Sí   | ✅ Sí        | ✅ Sí
+**Control diario de materiales en obra**               | ✅ Sí                   | ❌ No   | ❌ No        | ❌ No
+**Cálculo de elementos individuales (ej. columnas)**   | ✅ Sí                   | ❌ No   | ❌ No        | ❌ No
+Chatbot para consultas rápidas                         | ✅ Sí                   | ❌ No   | ❌ No        | ❌ No
+Accesibilidad para PYMEs                               | ✅ Sí                   | ❌ No   | ❌ No        | ❌ No
+Flexibilidad y escalabilidad                           | ✅ Sí                   | ❌ No   | ❌ No        | ❌ No
+
+**Diferenciación clave:**  
+- Control diario de materiales en obra para supervisión en tiempo real.  
+- Cálculo detallado de elementos constructivos individuales.  
+- Chatbot integrado para agilizar consultas sin navegar múltiples menús.  
+- Plataforma escalable y adaptable a distintos contextos de la industria.  
+
+---
+
 ### Objetivos a corto y largo plazo
 
+- **Short-term (próximos 2 meses – fin del curso):**  
+  - Consolidar todas las funcionalidades básicas (gestión de proyectos, materiales, compras, trabajadores y chatbot).  
+  - Garantizar estabilidad del sistema con validaciones, pruebas unitarias y documentación completa.  
+  - Entregar un producto listo para que el cliente lo use en proyectos reales al finalizar el semestre.  
+
+- **Long-term (posterior al curso – uso del cliente):**  
+  - Que el cliente adopte la plataforma como herramienta diaria de gestión de obras.  
+  - Ampliar funcionalidades hacia analítica avanzada: métricas de eficiencia, proyección financiera y reportes de desempeño.  
+  - Escalar la plataforma para constructoras medianas y grandes, con posibilidad de internacionalización.  
+  - Desarrollar una versión móvil para registrar avances y consumos directamente desde la obra.  
 
 ## Descripción del Negocio
 ### Historia y Antecedentes
