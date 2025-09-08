@@ -132,13 +132,90 @@ El proyecto se fundamenta en los siguientes valores:
 
 
 ## Análisis del Mercado
+
 ### Investigación de mercado
+
+El sector de la construcción en Colombia representa alrededor del **7% del PIB nacional** y genera más de **1,5 millones de empleos directos** (fuente: **DANE, 2023**).  
+Uno de los principales problemas identificados es la ineficiencia en la planeación presupuestal, especialmente en constructoras pequeñas y medianas, que dependen en un **70% de hojas de cálculo o métodos manuales** (fuente: **Camacol, 2022**).
+
+Esto provoca:
+
+- Sobrecostos en más del **30% de las obras de vivienda**.  
+- Dificultades para controlar inventarios y justificar compras.  
+- Retrasos en plazos de entrega por desajustes financieros.  
+
+En este contexto, existe una clara **oportunidad de mercado** para soluciones tecnológicas ligeras, accesibles y enfocadas en el control presupuestal detallado.  
+
+---
 
 ### Segmentación del mercado
 
+**Segmentación geográfica:**
+
+- Inicial: Colombia (mercado local en Medellín y otras ciudades principales).  
+- Escalable: Latinoamérica, con alto número de PYMEs constructoras.  
+
+**Segmentación demográfica:**
+
+- Empresas constructoras pequeñas y medianas (5–50 empleados).  
+- Profesionales independientes: ingenieros civiles, arquitectos, técnicos en construcción.  
+
+**Segmentación psicográfica:**
+
+- Usuarios que buscan optimización de recursos y reducción de errores financieros.  
+- Empresas que no pueden pagar ERPs internacionales costosos.  
+
+**Segmentación conductual:**
+
+- Usuarios que necesitan trazabilidad de datos en tiempo real.  
+- Preferencia por aplicaciones web fáciles de usar, sin instalación compleja.  
+
+---
+
 ### Clientes objetivo
 
+- **Constructoras pequeñas y medianas:** que manejan entre 5 y 10 proyectos por semestre y necesitan control granular de materiales y costos.  
+- **Jefes de obra:** principales usuarios que requieren registrar consumos, calcular presupuestos y controlar avances diarios.  
+- **Gestores de inventario:** responsables de entradas y salidas de materiales.  
+- **Contratistas independientes:** buscan una herramienta accesible para mejorar la precisión en sus presupuestos.  
+
+---
+
 ### Análisis de competencia
+
+#### Competidores directos e indirectos
+
+- **Procore** – ERP robusto para grandes constructoras.  
+- **Buildertrend** – Plataforma de gestión de proyectos, más enfocada en EE. UU.  
+- **Sienge** – Software brasileño para constructoras medianas y grandes.  
+- **Quercusoft / Arquisoft Plus (locales)** – Programas en Excel o PC, menos flexibles y con curvas de aprendizaje.  
+
+---
+
+#### Fortalezas y debilidades de los competidores
+
+| Competidor              | Fortalezas                                                                 | Debilidades                                                                 |
+|--------------------------|----------------------------------------------------------------------------|------------------------------------------------------------------------------|
+| **Procore**             | Plataforma completa tipo ERP, integración contable, escalable para grandes proyectos. | Alto costo, requiere infraestructura, poco accesible para PYMEs.            |
+| **Buildertrend**        | Popular en EE. UU., interfaz moderna, colaboración en línea.               | Enfoque en mercado estadounidense, costos altos, poco adaptado a Colombia.  |
+| **Sienge**              | Amplio en Latinoamérica, integración con proveedores y bancos.             | Complejo de implementar, costoso para empresas pequeñas.                     |
+| **Quercusoft / Arquisoft Plus** | Adaptados al mercado local, facilidad en presupuestos básicos.                   | Obsoletos, dependientes de Excel o instalaciones locales, poca trazabilidad. |
+
+---
+
+### Cómo se diferencia Inclusive Budget+
+
+**Inclusive Budget+ se destaca por:**
+
+- **Accesibilidad para PYMEs:** modelo SaaS sencillo, sin necesidad de infraestructura compleja.  
+- **IA aplicada a presupuestos:** estimación rápida basada en metrajes y descripciones iniciales.  
+- **Control diario de materiales:** único entre competidores en ofrecer trazabilidad de consumos por día.  
+- **Cálculo detallado de elementos constructivos:** permite descomponer en componentes como muros, columnas y cimientos.  
+- **Chatbot integrado:** consultas rápidas sin navegar en menús extensos, optimizando tiempo de los usuarios.  
+- **Enfoque local:** diseñado con precios unitarios y prácticas constructivas típicas de Colombia.  
+
+En conclusión, **Inclusive Budget+ combina simplicidad, precisión y automatización**, siendo la herramienta ideal para constructoras que requieren control financiero y técnico sin los altos costos de plataformas internacionales.  
+
  
 ## Producto o Servicio
 ### Descripción del producto/Servicio
