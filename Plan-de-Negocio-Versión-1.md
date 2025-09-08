@@ -144,6 +144,8 @@ Esto provoca:
 - Dificultades para controlar inventarios y justificar compras.  
 - Retrasos en plazos de entrega por desajustes financieros.  
 
+<img width="1945" height="1180" alt="image" src="https://github.com/user-attachments/assets/1a441835-6785-4bcb-9aba-6b090eff4810" />
+
 En este contexto, existe una clara **oportunidad de mercado** para soluciones tecnológicas ligeras, accesibles y enfocadas en el control presupuestal detallado.  
 
 ---
