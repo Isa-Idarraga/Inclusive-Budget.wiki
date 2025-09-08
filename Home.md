@@ -278,7 +278,9 @@ Link directo al [miro](https://miro.com/welcomeonboard/WFd5NGZNYVBkaWtmWkFtN0lkd
 
 | Código | Historia de Usuario                                                                                      |
 |--------|----------------------------------------------------------------------------------------------------------|
-| HU01   | [Crear un nuevo proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/1)                     |
+| HU01A   | [Crear un nuevo proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/1)                     |
+| HU01B   | [Crear un nuevo proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/42)                     |
+| HU01C   | [Crear un nuevo proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/43)                     |
 | HU02   | [Consultar el historial de proyectos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/2)         |
 | HU03   | [Añadir componentes estándar al presupuesto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/3) |
 | HU04   | [Crear procesos personalizados en el presupuesto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/4) |
