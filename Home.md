@@ -298,7 +298,9 @@ Link directo al [miro](https://miro.com/welcomeonboard/WFd5NGZNYVBkaWtmWkFtN0lkd
 | HU16   | [Agregar materiales a la base de datos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/25) |
 | HU17   | [Registrar uso diario de materiales en calendario](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/20) |
 | HU18   | [Mostrar gráficos de presupuesto vs gasto real](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/24) |
-| HU19   | [Exportar datos e informes a Excel](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/18)         |
+| HU19A   | [Exportar Presupuesto a Excel ](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/18)         |
+| HU19B   | [Exportar Gastos Diarios a Excel  ](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/105)         |
+| HU19C   | [Exportar Comparativo Presupuesto vs Gasto Real a Excel  ](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/106)         |
 | HU20   | [Consultar dashboards visuales del proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/16) |
 | HU21   | [Iniciar sesión con usuario y contraseña](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/14)   |
 | HU22   | [Acceder a la gestión de inventario](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/12)   |
