@@ -190,6 +190,18 @@ En este contexto, existe una clara **oportunidad de mercado** para soluciones te
 - **Sienge** – Software brasileño para constructoras medianas y grandes.  
 - **Quercusoft / Arquisoft Plus (locales)** – Programas en Excel o PC, menos flexibles y con curvas de aprendizaje.  
 
+### Fuentes
+
+- **Camacol – Informe Económico 115 (2022):**  
+  [https://camacol.co/sites/default/files/descargables/Informe%20Econ%C3%B3mico%20115_0.pdf](https://camacol.co/sites/default/files/descargables/Informe%20Econ%C3%B3mico%20115_0.pdf)  
+
+- **DANE – Estadísticas de Construcción:**  
+  [https://www.dane.gov.co/index.php/estadisticas-por-tema/construccion/indicadores-economicos-alrededor-de-la-construccion](https://www.dane.gov.co/index.php/estadisticas-por-tema/construccion/indicadores-economicos-alrededor-de-la-construccion)  
+
+- **Findeter – Balance y perspectivas del sector construcción en Colombia (2023):**  
+  [https://www.findeter.gov.co/blog/informes-economicos/balance-y-perspectivas-del-sector-de-la-construccion-en-colombia](https://www.findeter.gov.co/blog/informes-economicos/balance-y-perspectivas-del-sector-de-la-construccion-en-colombia)  
+
+
 ---
 
 #### Fortalezas y debilidades de los competidores
