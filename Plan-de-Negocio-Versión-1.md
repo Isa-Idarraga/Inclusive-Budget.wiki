@@ -231,12 +231,78 @@ En este contexto, existe una clara **oportunidad de mercado** para soluciones te
 En conclusión, **Inclusive Budget+ combina simplicidad, precisión y automatización**, siendo la herramienta ideal para constructoras que requieren control financiero y técnico sin los altos costos de plataformas internacionales.  
 
  
-## Producto o Servicio
-### Descripción del producto/Servicio
+## Descripción del Producto o Servicio  
 
-### Propuesta de valor
+Inclusive Budget es una aplicación web pensada para la **gestión de obras de construcción**. La idea es que todo se pueda manejar desde un solo lugar: proyectos, materiales, presupuestos y hasta el control de gastos.  
 
-### Ciclo de vida del producto
+**Principales características:**  
+- **Gestión de proyectos:** cada obra queda registrada y se puede ir siguiendo paso a paso.  
+- **Presupuestos automáticos:** con solo ingresar los materiales y trabajadores, el sistema arma el presupuesto. Además, puede generar diferentes versiones si cambian precios o cantidades.  
+- **Inventario:** sabemos exactamente qué materiales tenemos, en qué cantidad y a qué obra se destinaron.  
+- **Control de gastos:** se registran los gastos diarios y se ve cómo impactan en el presupuesto.  
+- **Dashboard:** gráficos fáciles de entender (barras, tortas, líneas) que muestran cómo va el proyecto en plata y en avance.  
+- **Roles de usuario:** cada persona del equipo tiene un nivel de acceso distinto (administrador, supervisor, trabajador).  
+- **Asistente con IA:** un chatbot que ayuda a armar presupuestos y responde dudas sobre términos o procesos.  
+
+**Beneficios clave para el cliente:**  
+- Ahorro de tiempo, porque centraliza todo en una sola plataforma.  
+- Menos errores al calcular costos.  
+- Mayor organización y control de materiales.  
+- Información clara y en tiempo real para tomar mejores decisiones.  
+- Más tranquilidad al tener trazabilidad de cada recurso y gasto.  
+
+---
+
+## Propuesta de Valor  
+
+Lo que hace único a Inclusive Budget es que **mezcla gestión de construcción con herramientas tecnológicas modernas**. No es solo un Excel bonito, es un sistema completo que da control y orden a proyectos que normalmente se manejan “a mano” o de forma desorganizada.  
+
+El valor está en que resuelve uno de los problemas más grandes de las constructoras y contratistas: **la falta de control sobre el dinero y los recursos**. Con esto, los clientes logran:  
+- Evitar sobrecostos innecesarios.  
+- Llevar un control claro del avance de la obra.  
+- Mejorar la rentabilidad de cada proyecto.  
+
+
+## Ciclo de Vida del Producto  
+
+**Sprint 0 – Definición del producto:**  
+Este sprint fue clave porque aquí no se programó nada, sino que nos concentramos en **definir qué es Inclusive Budget** y cómo lo íbamos a construir.  
+- Se identificaron las necesidades del Product Owner y se redactaron los primeros requisitos.  
+- Se diseñaron diagramas de clases y casos de uso para entender bien el dominio: proyectos, presupuestos, inventarios, trabajadores, gastos y dashboards.  
+- También se definieron los roles de usuario y las prioridades del sistema.  
+En pocas palabras, este sprint fue para **poner todo en orden antes de empezar a codificar**.  
+
+**Sprint 1 – Introducción (MVP):**  
+Aquí se desarrolló el **mínimo producto viable**. La meta era tener algo que ya funcionara, aunque fuera con lo básico.  
+- Se implementó la creación de proyectos y el registro inicial de presupuestos.  
+- Se configuró la base de datos en PostgreSQL y la estructura principal en Django.  
+- Se creó un sistema de usuarios con roles básicos (administrador y trabajador).  
+- Al final, se presentó al Product Owner una primera versión que demostraba cómo se podía empezar a usar el sistema.  
+Este sprint sirvió para que el PO diera retroalimentación y confirmara que íbamos por el camino correcto.  
+
+**Sprint 2 y Sprint 3 – Crecimiento:**  
+En estos dos sprints el producto empezó a **evolucionar y mejorar mucho más**. Cada entrega sumaba nuevas funciones y también se ajustaban cosas que el Product Owner pedía cambiar.  
+- Se añadió el **módulo de inventario**, con entradas y salidas de materiales.  
+- Se desarrolló el **control de gastos diarios**, que ayuda a ver cómo el gasto afecta el presupuesto.  
+- Se incorporaron los **dashboards interactivos**, con gráficos de barras, tortas y líneas para facilitar la interpretación.  
+- Se exploró el uso de **IA como asistente**, para guiar al usuario en la creación de presupuestos y explicar conceptos.  
+- Se trabajó en mejorar la usabilidad, corrigiendo errores y haciendo la interfaz más clara.  
+Estos dos sprints fueron los de mayor crecimiento, porque el sistema pasó de ser algo básico a tener ya varias funciones claves.  
+
+**Sprint 4 – Madurez (Entrega final):**  
+El último sprint se enfocó en dejar el sistema **estable y listo para ser usado** por el Product Owner.  
+- Se corrigieron errores que se detectaron en pruebas anteriores.  
+- Se optimizó la seguridad, los roles de usuario y los permisos.  
+- Se mejoraron los dashboards para que mostraran información más precisa y útil.  
+- Se documentó el sistema y se preparó para su entrega final.  
+En esta etapa, Inclusive Budget ya estaba consolidado como una herramienta real, no solo como un prototipo.  
+
+**Evolución (después del curso):**  
+Aunque el ciclo del proyecto académico termina con el Sprint 4, la idea no muere aquí.  
+- El sistema tiene potencial de seguir creciendo con funciones como **predicciones con IA**, **integración con sistemas contables** o incluso conexión con proveedores. Además tiene el potencial para cambiar su enfoque a las PYMES y escalarse a empresas mucho mas grandes.
+- También podría adaptarse para otros sectores más allá de construcción, como **logística o manufactura**.  
+
+Esto garantiza que Inclusive Budget no se quede estancado, sino que pueda seguir evolucionando si se decide continuar con él después de la universidad. O   
 
 ## Implementación
 ### Cronograma
