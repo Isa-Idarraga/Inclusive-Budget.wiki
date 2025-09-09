@@ -292,6 +292,10 @@ Link directo al [miro](https://miro.com/welcomeonboard/WFd5NGZNYVBkaWtmWkFtN0lkd
 | HU09B   | [Visualizar roles y tarifas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/107)           |
 | HU09C   | [Eliminar roles y tarifas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/108)           |
 | HU10   | [Generar presupuesto estimado con IA](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/10)        |
+| HU10A   | [Ingreso de datos básicos para presupuesto con IA](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/110)        |
+| HU10B   | [Generación de presupuesto preliminar con IA](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/111)        |
+| HU10C   | [Visualización y acciones sobre presupuesto generado por IA](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/112)        |
+| HU10D   | [Confirmación y edición completa del presupuesto generado](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/113)        |
 | HU11   | [Registrar entrada de materiales por lote y fecha](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/11) |
 | HU12   | [Registrar gasto de materiales en obras](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/13)     |
 | HU13   | [Adjuntar fotos de comprobantes de compra](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/15)   |
