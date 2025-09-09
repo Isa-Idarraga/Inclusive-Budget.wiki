@@ -97,7 +97,7 @@ Con esta configuración, Flake8 analiza exclusivamente los archivos fuente del p
 
 ---
 
-### Esto ayuda a:
+Esto ayuda a:
 
 * Prevenir errores de estilo antes de subir cambios al repositorio.
 
