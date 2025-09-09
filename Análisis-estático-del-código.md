@@ -33,9 +33,13 @@ Se instalaron las herramientas en el entorno virtual del proyecto mediante:
 ```bash
 pip install flake8 black pre-commit
 pip freeze > requirements.txt
+```
+---
 
 ## Configuración de Flake8 
 Se creó el archivo `.flake8` en la raíz del proyecto `(junto a manage.py)`:
+
+---
 
 ## Justificación y explicación del archivo `.flake8`
 
@@ -57,6 +61,8 @@ exclude =
     db.sqlite3,
     migrations,
     manage.py
+```
+
 
 `[flake8]`
 
@@ -81,9 +87,13 @@ Estas reglas no representan un riesgo funcional, y su omisión mejora la integra
 `exclude = ...`
 Define qué carpetas o archivos deben ser excluidos del análisis. Esto evita que Flake8 revise código que no requiere análisis, como código generado automáticamente o entornos virtuales.
 
+---
+
 ## Resultado esperado
 
 Con esta configuración, Flake8 analiza exclusivamente los archivos fuente del proyecto, omitiendo carpetas y archivos irrelevantes, y evita conflictos con Black, asegurando un análisis efectivo, limpio y consistente.
+
+---
 
 ### Esto ayuda a:
 
@@ -101,6 +111,8 @@ Black se utilizó para aplicar formato estándar en todo el proyecto:
 
 Este comando reescribe todo el código siguiendo buenas prácticas sin necesidad de configuración adicional.
 
+---
+
 ## Automatización con Pre-commit
 
 Para garantizar que todo el código esté formateado y validado antes de ser guardado en el repositorio, se configuró `pre-commit` para ejecutar *Black* y *Flake8* antes de cada `git commit`.
@@ -108,6 +120,8 @@ Para garantizar que todo el código esté formateado y validado antes de ser gua
 Archivo `.pre-commit-config.yaml`, luego se instalan los hooks con el comando `pre-commit install`.
 
 A partir de este punto, cada vez que se ejecute `git commit`, las herramientas se ejecutarán automáticamente. Si hay errores, el commit se detiene hasta que se resuelvan.
+
+---
 
 ## Proceso aplicado
 
