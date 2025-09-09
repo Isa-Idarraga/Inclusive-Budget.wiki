@@ -53,7 +53,9 @@ max-line-length = 88
 extend-ignore = E203, W503
 exclude =
     .git,
+    .gitignore,
     __pycache__,
+    myenv,
     env,
     venv,
     build,
