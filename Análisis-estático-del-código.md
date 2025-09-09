@@ -1,10 +1,10 @@
-# 🧪 Análisis Estático de Código – Inclusive Budget
+# Análisis Estático de Código – Inclusive Budget
 
 Este documento describe la implementación del análisis estático de código para el proyecto **Inclusive Budget**, desarrollado con Django y PostgreSQL. Esta implementación cumple con los requerimientos establecidos para control de calidad en el código fuente, mediante herramientas estándar de la comunidad Python.
 
 ---
 
-## 🎯 ¿Qué es el análisis estático de código?
+## ¿Qué es el análisis estático de código?
 
 Es el proceso de examinar el código fuente **sin ejecutarlo**, con el objetivo de detectar:
 
@@ -17,7 +17,7 @@ Esto permite mantener un código **limpio, uniforme y fácil de mantener**, incl
 
 ---
 
-## 🛠 Herramientas utilizadas
+## Herramientas utilizadas
 
 | Herramienta | Descripción |
 |-------------|-------------|
@@ -26,7 +26,7 @@ Esto permite mantener un código **limpio, uniforme y fácil de mantener**, incl
 
 ---
 
-## ⚙️ Instalación
+## Instalación
 
 Se instalaron las herramientas en el entorno virtual del proyecto mediante:
 
@@ -37,7 +37,7 @@ pip freeze > requirements.txt
 ## Configuración de Flake8 
 Se creó el archivo `.flake8` en la raíz del proyecto `(junto a manage.py)`:
 
-## 📝 Justificación y explicación del archivo `.flake8`
+## Justificación y explicación del archivo `.flake8`
 
 El archivo `.flake8` define las reglas que usará la herramienta Flake8 para analizar el código del proyecto. Esta configuración fue diseñada para ser compatible con Django, los estándares de la comunidad Python y el formateador automático **Black**.
 
