@@ -344,14 +344,13 @@ A continuación se detallan los recursos clave utilizados para el desarrollo del
 |  Computadores con conexión a internet | Necesarios para desarrollo, documentación, testing y control de versiones    |
 |  Python 3.11 + Django 4.x           | Lenguaje y framework principal del backend                                   |
 |  PostgreSQL                         | Base de datos relacional robusta, utilizada en el entorno compartido (RDS)  |
-|  Figma + draw.io                   | Herramientas para diseñar diagramas UML y de navegación                     |
+|  WIX                   | Herramienta para diseñar el mockup incial de referencia para el desarrollo del MVP        |
 |  Bizagi                             | Herramienta para realizar diagramas de flujo                                |
 |  Flake8 + Black                     | Herramientas para análisis estático y formateo automático del código         |
-|  Pre-commit                         | Automatiza el análisis antes de cada commit                                  |
 |  GitHub (repositorio + wiki)       | Plataforma de control de versiones, colaboración y documentación             |
 |  Pruebas funcionales manuales       | Validación de historias de usuario y reporte de errores                      |
 |  Matplotlib / Plotly                | Librerías usadas para visualizaciones en los dashboards                      |
-|  IA con modelo básico (demo)        | Prototipo de asistente inteligente para presupuestación                      |
+|  GroqAPI        | Prototipo de asistente inteligente para presupuestación                      |
 
 > Todos los recursos fueron seleccionados por ser **gratuitos, mantenibles, de código abierto** y ampliamente adoptados por la comunidad.
 
