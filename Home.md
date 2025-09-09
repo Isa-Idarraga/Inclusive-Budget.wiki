@@ -288,7 +288,9 @@ Link directo al [miro](https://miro.com/welcomeonboard/WFd5NGZNYVBkaWtmWkFtN0lkd
 | HU06   | [Visualizar presupuesto detallado por componente y etapa](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/6) |
 | HU07   | [Registrar roles de trabajadores en un proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/7) |
 | HU08   | [Asignar tarifa diaria a cada rol de trabajador](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/8) |
-| HU09   | [Editar o eliminar roles y tarifas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/9)           |
+| HU09   | [Editar roles y tarifas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/9)           |
+| HU09B   | [Visualizar roles y tarifas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/107)           |
+| HU09C   | [Eliminar roles y tarifas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/108)           |
 | HU10   | [Generar presupuesto estimado con IA](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/10)        |
 | HU11   | [Registrar entrada de materiales por lote y fecha](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/11) |
 | HU12   | [Registrar gasto de materiales en obras](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/13)     |
