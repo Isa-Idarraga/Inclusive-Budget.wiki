@@ -281,8 +281,9 @@ Link directo al [miro](https://miro.com/welcomeonboard/WFd5NGZNYVBkaWtmWkFtN0lkd
 | HU01A   | [Crear un nuevo proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/1)                     |
 | HU01B   | [Editar Proyecto Existente](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/42)                     |
 | HU01C   | [Eliminar Proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/43)                     |
-| HU02   | [Consultar el historial de proyectos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/2)         |
-| HU03   | [Añadir componentes estándar al presupuesto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/3) |
+| HU02A   | [Listar Proyectos (Orden Cronológico)](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/2)         |
+| HU02B   | [Filtrar y Buscar en el historial de proyectos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/28) |
+| HU03   | [Añadir componentes estándares al presupuesto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/3) |
 | HU04   | [Crear procesos personalizados en el presupuesto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/4) |
 | HU05   | [Ingresar medidas exactas para calcular materiales](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/5) |
 | HU06   | [Visualizar presupuesto detallado por componente y etapa](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/6) |
