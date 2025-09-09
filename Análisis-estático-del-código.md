@@ -31,7 +31,7 @@ Esto permite mantener un código **limpio, uniforme y fácil de mantener**, incl
 Se instalaron las herramientas en el entorno virtual del proyecto mediante:
 
 ```bash
-pip install flake8 black pre-commit
+pip install flake8 black
 pip freeze > requirements.txt
 ```
 ---
@@ -115,16 +115,6 @@ Este comando reescribe todo el código siguiendo buenas prácticas sin necesidad
 
 ---
 
-## Automatización con Pre-commit
-
-Para garantizar que todo el código esté formateado y validado antes de ser guardado en el repositorio, se configuró `pre-commit` para ejecutar *Black* y *Flake8* antes de cada `git commit`.
-
-Archivo `.pre-commit-config.yaml`, luego se instalan los hooks con el comando `pre-commit install`.
-
-A partir de este punto, cada vez que se ejecute `git commit`, las herramientas se ejecutarán automáticamente. Si hay errores, el commit se detiene hasta que se resuelvan.
-
----
-
 ## Proceso aplicado
 
 ### 1. Análisis inicial con Flake8
@@ -144,7 +134,3 @@ Corremos de nuevo el comando `flake8`
 <img width="1001" height="829" alt="image" src="https://github.com/user-attachments/assets/eb06af37-6bc8-4399-9f3a-924b4220820e" />
 
 Hay que tener en cuenta, que black resuelve automáticamente muchos de los errores informados por flake8, pero no todos, hay algunos como se pueden ver en el antes y después de usar black, no se resuelven ya que estos se deben de corregir manualmente, por ejemplo secciones de código muerto tal y como imports que se hacen dentro del código pero que no se terminan usando.
-
-### 4. Verificación del hook de pre-commit
-
-A la hora de hacer un commit flask8 y black se activarán automáticamente antes de realizar el commit y mostraran errores si los hay antes de aceptar el commit.
