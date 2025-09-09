@@ -307,6 +307,68 @@ Esto garantiza que Inclusive Budget no se quede estancado, sino que pueda seguir
 ## Implementación
 ### Cronograma
 
-### Hitos clave
+El cronograma se estructuró por sprints siguiendo una metodología ágil. Cada sprint tuvo entregables funcionales y medibles. A continuación se presenta una vista general de la planificación y ejecución del proyecto:
 
-### Recursos necesarios
+| Sprint     | Objetivo principal                                               | Entregables clave                                |
+|------------|------------------------------------------------------------------|--------------------------------------------------|
+| **Sprint 0** | Definición del producto y diseño técnico                        | Requisitos, roles, diagramas de clases y casos de uso |
+| **Sprint 1** | Desarrollo del MVP                                              | Creación de proyectos, base de datos, sistema de usuarios |
+| **Sprint 2** | Implementación de inventario y control de gastos                | Entradas/salidas de materiales, gastos diarios   |
+| **Sprint 3** | Dashboards, IA, mejoras de interfaz y experiencia de usuario    | Visualizaciones, asistente con IA, feedback del PO |
+| **Sprint 4** | Estabilización, seguridad, documentación y entrega final        | Sistema estable, documentación, versión final    |
+
+> Cada sprint incluyó e incluirá retroalimentación del Product Owner para asegurar que el desarrollo iba en la dirección correcta.
+
+---
+
+### Hitos Clave
+
+Los siguientes hitos fueron considerados críticos en el ciclo de vida del producto. Son **medibles**, **relevantes** y **alineados con la evolución funcional del sistema**:
+
+| Hito                             | Descripción                                                                 | Sprint     |
+|----------------------------------|-----------------------------------------------------------------------------|------------|
+| ✅ Definición del alcance         | Requisitos iniciales, roles, modelos y casos de uso                         | Sprint 0   |
+| ✅ MVP funcional                  | CRUD de proyectos, sistema de usuarios, base conectada                     | Sprint 1   |
+| ✅ Inventario + control de gastos | Registro de materiales y gastos diarios integrados al presupuesto          | Sprint 2   |
+| ✅ Dashboards e IA                | Visualizaciones y asistente inteligente                                     | Sprint 3   |
+| ✅ Entrega final estable          | Sistema documentado, funcional y con seguridad implementada                | Sprint 4   |
+
+---
+
+### Recursos Necesarios
+
+A continuación se detallan los recursos clave utilizados para el desarrollo del sistema, junto con su justificación técnica:
+
+| Recurso                              | Justificación                                                                 |
+|--------------------------------------|-------------------------------------------------------------------------------|
+|  Computadores con conexión a internet | Necesarios para desarrollo, documentación, testing y control de versiones    |
+|  Python 3.11 + Django 4.x           | Lenguaje y framework principal del backend                                   |
+|  PostgreSQL                         | Base de datos relacional robusta, utilizada en el entorno compartido (RDS)  |
+|  Figma + draw.io                   | Herramientas para diseñar diagramas UML y de navegación                     |
+|  Bizagi                             | Herramienta para realizar diagramas de flujo                                |
+|  Flake8 + Black                     | Herramientas para análisis estático y formateo automático del código         |
+|  Pre-commit                         | Automatiza el análisis antes de cada commit                                  |
+|  GitHub (repositorio + wiki)       | Plataforma de control de versiones, colaboración y documentación             |
+|  Pruebas funcionales manuales       | Validación de historias de usuario y reporte de errores                      |
+|  Matplotlib / Plotly                | Librerías usadas para visualizaciones en los dashboards                      |
+|  IA con modelo básico (demo)        | Prototipo de asistente inteligente para presupuestación                      |
+
+> Todos los recursos fueron seleccionados por ser **gratuitos, mantenibles, de código abierto** y ampliamente adoptados por la comunidad.
+
+---
+
+## Relación con el Ciclo de Vida del Producto
+
+La implementación reflejó el ciclo de vida definido:
+
+- **Sprint 0** fue estrictamente analítico y estratégico, permitiendo construir una base sólida antes de programar.
+- **Sprint 1** entregó un MVP usable, lo que permitió obtener retroalimentación rápida.
+- **Sprint 2 y 3** expandieron funcionalidades críticas y mejoraron la experiencia del usuario.
+- **Sprint 4** consolidó el sistema como un producto funcional, estable y documentado.
+- **Después del curso**, el sistema tiene una proyección clara de evolución, integraciones y adaptación a otros sectores o escalabilidad para PYMES.
+
+---
+
+## Conclusión
+
+La implementación de Inclusive Budget se realizó de forma **estructurada, ágil y realista**, cumpliendo hitos funcionales en cada sprint. La identificación y uso de recursos fue adecuada para los objetivos del sistema, y se garantizó la trazabilidad de cada entrega a través de pruebas, documentación y control de versiones.
