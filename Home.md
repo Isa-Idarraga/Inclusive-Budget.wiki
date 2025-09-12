@@ -165,7 +165,7 @@ Inclusive-Budget busca ayudar al jefe de obra con una herramienta simple, automa
 - **🟨 Diferenciador frente a nuestro sistema**:  
   STACK se centra en la **digitalización y medición automática de planos** (takeoff digital), mientras que nuestro sistema se basa en **costos unitarios predefinidos** y control operativo de presupuestos por obra, sin análisis gráfico de planos.
 
-<img width="1894" height="974" alt="Captura de pantalla 2025-08-06 130558" src="https://github.com/user-attachments/assets/84d93a41-b217-4ea3-83ea-ebb4c67fa847" />
+<img  alt="Captura de pantalla 2025-08-06 130558" src="https://github.com/user-attachments/assets/84d93a41-b217-4ea3-83ea-ebb4c67fa847" />
 
 ---
 
@@ -188,7 +188,7 @@ Inclusive-Budget busca ayudar al jefe de obra con una herramienta simple, automa
 - **🟨 Diferenciador frente a nuestro sistema**:  
   Procore es una **plataforma integral tipo ERP**, mientras que nuestro sistema se centra exclusivamente en **presupuestación técnica y control por obra**, siendo mucho más liviano y enfocado para empresas constructoras pequeñas o medianas.
 
-<img width="1896" height="952" alt="Captura de pantalla 2025-08-06 130737" src="https://github.com/user-attachments/assets/8762a40c-858e-4c83-b7d2-9b98960de5b4" />
+<img alt="Captura de pantalla 2025-08-06 130737" src="https://github.com/user-attachments/assets/8762a40c-858e-4c83-b7d2-9b98960de5b4" />
 
 ---
 
@@ -211,7 +211,7 @@ Inclusive-Budget busca ayudar al jefe de obra con una herramienta simple, automa
 - **🟨 Diferenciador frente a nuestro sistema**:  
   Planyard se enfoca en el **control financiero y flujo de pagos**, mientras que nuestro sistema está enfocado en el **cálculo técnico del presupuesto** con base en **precios unitarios por actividad** y gestión de datos técnicos de obra.
 
-<img width="1893" height="972" alt="Captura de pantalla 2025-08-06 130826" src="https://github.com/user-attachments/assets/1039f71a-fae9-4777-9de0-34a9e64752e2" />
+<img alt="Captura de pantalla 2025-08-06 130826" src="https://github.com/user-attachments/assets/1039f71a-fae9-4777-9de0-34a9e64752e2" />
 
 ---
 
@@ -261,9 +261,9 @@ Ambos perfiles colaboran para asegurar un manejo eficiente, preciso y controlado
 - Infraestructura de servidores, ya sea en la nube o locales, que alojan y garantizan la disponibilidad, seguridad y desempeño del aplicativo y su base de datos.
 
 # Proceso de Interacción 
-Link Diagrama de flujo: https://drive.google.com/file/d/1juzq-AurHfOrQw8X2maO2fyUkZmfvm0z/view?usp=sharing
+[Link Diagrama de flujo](https://drive.google.com/file/d/1juzq-AurHfOrQw8X2maO2fyUkZmfvm0z/view?usp=sharing)
 
-<img width="9096" height="2988" alt="inclusive budget diagrama de flujo" src="https://github.com/user-attachments/assets/01ba9139-41d4-4cad-aa34-d0bf8ce94d79" />
+<img alt="inclusive budget diagrama de flujo" src="https://github.com/user-attachments/assets/01ba9139-41d4-4cad-aa34-d0bf8ce94d79" />
 
 
 # Story Mapping
@@ -276,55 +276,85 @@ Link directo al [miro](https://miro.com/welcomeonboard/WFd5NGZNYVBkaWtmWkFtN0lkd
 
 # Historias de usuario
 
-| Código | Historia de Usuario                                                                                      |
+| Código | Historia de Usuario |
 |--------|----------------------------------------------------------------------------------------------------------|
-| HU01A   | [Crear un nuevo proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/1)                     |
-| HU01B   | [Editar Proyecto Existente](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/42)                     |
-| HU01C   | [Eliminar Proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/43)                     |
-| HU02A   | [Listar Proyectos (Orden Cronológico)](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/2)         |
-| HU02B   | [Filtrar y Buscar en el historial de proyectos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/28) |
-| HU03   | [Añadir componentes estándares al presupuesto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/3) |
-| HU04   | [Crear procesos personalizados en el presupuesto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/4) |
-| HU05   | [Ingresar medidas exactas para calcular materiales](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/5) |
-| HU06   | [Visualizar presupuesto detallado por componente y etapa](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/6) |
-| HU07   | [Registrar roles de trabajadores en un proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/7) |
-| HU08   | [Asignar tarifa diaria a cada rol de trabajador](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/8) |
-| HU09   | [Editar roles y tarifas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/9)           |
-| HU09B   | [Visualizar roles y tarifas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/107)           |
-| HU09C   | [Eliminar roles y tarifas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/108)           |
-| HU10   | [Generar presupuesto estimado con IA](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/10)        |
-| HU10A   | [Ingreso de datos básicos para presupuesto con IA](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/110)        |
-| HU10B   | [Generación de presupuesto preliminar con IA](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/111)        |
-| HU10C   | [Visualización y acciones sobre presupuesto generado por IA](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/112)        |
-| HU10D   | [Confirmación y edición completa del presupuesto generado](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/113)        |
-| HU11   | [Registrar entrada de materiales por lote y fecha](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/11) |
-| HU12   | [Registrar gasto de materiales en obras](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/13)     |
-| HU13   | [Adjuntar fotos de comprobantes de compra](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/15)   |
-| HU14   | [Editar precios y datos de materiales](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/17)       |
-| HU15   | [Eliminar materiales obsoletos del catálogo](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/26) |
-| HU16   | [Agregar materiales a la base de datos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/25) |
-| HU17   | [Registrar uso diario de materiales en calendario](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/20) |
-| HU18   | [Mostrar gráficos de presupuesto vs gasto real](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/24) |
-| HU19A   | [Exportar Presupuesto a Excel ](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/18)         |
-| HU19B   | [Exportar Gastos Diarios a Excel  ](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/105)         |
-| HU19C   | [Exportar Comparativo Presupuesto vs Gasto Real a Excel  ](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/106)         |
-| HU20   | [Consultar dashboards visuales del proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/16) |
-| HU21   | [Iniciar sesión con usuario y contraseña](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/14)   |
-| HU22   | [Acceder a la gestión de inventario](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/12)   |
+| HU01A | [Crear un nuevo proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/1) |
+| HU01B | [Editar Proyecto Existente](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/42) |
+| HU01C | [Eliminar Proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/43) |
+| HU02A | [Listar Proyectos (Orden Cronológico)](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/2) |
+| HU02B | [Filtrar y Buscar en el historial de proyectos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/128) |
+| HU02C | [Filtros del dashboard](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/129) |
+| HU03 | [Añadir componentes estándares al presupuesto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/3) |
+| HU04 | [Crear procesos personalizados dentro del presupuesto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/4) |
+| HU05 | [Ingresar las medidas exactas de cada componente](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/5) |
+| HU06 | [Visualizar el presupuesto detallado por componente y por etapa](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/6) |
+| HU07A | [Crear nuevos roles de trabajo](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/53) |
+| HU07B | [Asignar roles a un proyecto específico](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/54) |
+| HU07C | [Visualizar roles vinculados a un proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/55) |
+| HU08A | [Asignar tarifa diaria a un rol](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/56) |
+| HU08B | [Validar valor de salario base por día al guardar](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/57) |
+| HU08C | [Calcular el costo total de mano de obra en el presupuesto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/58) |
+| HU09 | [Editar roles y tarifas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/9) |
+| HU09B | [Visualizar Roles y Tarifas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/107) |
+| HU09C | [Eliminar Roles y Tarifas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/108) |
+| HU10 | [Generar presupuesto estimado con IA](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/10) |
+| HU10A | [Ingreso de datos básicos para presupuesto con IA](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/110) |
+| HU10B | [Generación de presupuesto preliminar con IA](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/111) |
+| HU10C | [Visualización y acciones sobre presupuesto generado por IA](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/112) |
+| HU10D | [Confirmación y edición completa del presupuesto generado](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/113) |
+| HU11 | [Registrar entrada de materiales](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/11) |
+| HU11B | [Actualizar stock con nueva entrada](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/121) |
+| HU11C | [Validación de entradas inválidas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/122) |
+| HU12 | [Acceder a gestión de inventario](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/12) |
+| HU12A | [Formulario de registro de salida de materiales](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/13) |
+| HU12B | [Validación de stock disponible](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/86) |
+| HU12C | [Procesamiento y registro de salida](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/87) |
+| HU12D | [Validación de stock insuficiente](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/85) |
+| HU13 | [Adjuntar comprobantes](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/15) |
+| HU14 | [Autenticación básica de usuarios](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/14) |
+| HU15 | [Eliminar materiales de la base de datos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/26) |
+| HU16 | [Agregar materiales a la base de datos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/25) |
+| HU17 | [Modificar datos de materiales](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/17) |
+| HU17A | [Registro básico de consumo diario](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/20) |
+| HU17B | [Actualización automática de stock y gastos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/83) |
+| HU17C | [Indicadores visuales en calendario](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/84) |
+| HU18 | [Ver gráficos de presupuesto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/24) |
+| HU18B | [Manejo de credenciales incorrectas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/88) |
+| HU19A | [Exportar presupuestos a Excel](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/18) |
+| HU19B | [Exportar Gastos Diarios a Excel](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/105) |
+| HU19C | [Exportar Comparativo Presupuesto vs Gasto Real a Excel](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/106) |
+| HU20A | [Visualizar dashboard con KPIs](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/16) |
+| HU21A | [Control de permisos por rol](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/89) |
+| HU21C | [Control de acceso por roles](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/22) |
+| HU22 | [Autenticación segura de usuarios](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/21) |
+| HU23 | [Ver proveedores](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/65) |
+| HU24 | [Editar proveedor](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/66) |
+| HU25 | [Eliminar proveedor](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/67) |
+| HU26 | [Agregar proveedor](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/68) |
+| HU27 | [Gestión de Proyectos de Obra](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/27) |
+| HU28 | [Parametrización y Cálculo del Presupuesto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/28) |
+| HU29 | [Gestión de Mano de Obra](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/29) |
+| HU30 | [Soporte de IA y Asistencias Automatizadas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/30) |
+| HU31 | [Registro y Monitoreo de Inventario](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/31) |
+| HU32 | [Control Diario de Gasto y Avance](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/32) |
+| HU33 | [Gestión de Accesos y Roles](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/33) |
+| HU34 | [Carga rápida del sistema](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/23) |
+| HU35 | [Validación de datos vacíos o inconsistentes](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/19) |
+| HU36 | [Gestión de Proveedores](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/64) |
 
 ## Elicitación de historias de requerimientos
 El proceso que llevamos a cabo para la elicitación de requisitos se centró principalmente en la interacción directa (mediante entrevista) con el Jefe de Obra, quien es el usuario principal y “todopoderoso” del aplicativo, además del cliente final. A través de entrevistas detalladas con él, pudimos captar con precisión su visión, necesidades, prioridades y expectativas para el sistema, asegurando que el diseño y funcionalidades respondieran fielmente a los objetivos reales y particulares del proyecto. Esta comunicación directa con quien tiene el conocimiento exacto permitió definir un marco claro y enfocado para el desarrollo.
 
-<img width="921" height="633" alt="image" src="https://github.com/user-attachments/assets/167f273d-75ee-4376-a1dc-e538c2b64f93" />
+<img alt="image" src="https://github.com/user-attachments/assets/167f273d-75ee-4376-a1dc-e538c2b64f93" />
 
 Por otro lado, la base metodológica complementaria fue la observación del proceso actual que utilizan para elaborar presupuestos, realizado mediante hojas de cálculo de Excel. Esta observación nos permitió comprender el flujo actual, identificar limitaciones y puntos de dolor, y así justificar y orientar las mejoras y automatizaciones que el nuevo sistema debía incluir. Al combinar la perspectiva experta del Jefe de Obra con la evidencia práctica del método vigente, logramos un conjunto de requisitos coherente y alineado con la realidad operativa del cliente final.
 
 ## Estimación de tamaño y esfuerzo
 Para la gestión y planificación del trabajo, realizamos una clasificación detallada de las tareas asignándoles un "Size" basado en la estimación de horas de trabajo requeridas para su desarrollo. Nuestro pivote fue 1 hora, por lo que cada número asignado a una tarea representa la cantidad de horas aproximadas que estimamos que tardaría en completarse ese requerimiento. Esta medida nos permitió dimensionar el esfuerzo de manera clara y homogénea, facilitando una distribución equilibrada de las actividades en el cronograma del proyecto. Para asegurar la precisión y consenso en estas estimaciones, utilizamos la técnica de Poker Planning, que mediante la participación colaborativa del equipo permitió valorar cada historia de usuario o tarea y llegar a acuerdos fundamentados en la experiencia y conocimiento colectivo, reduciendo incertidumbres y mejorando la predictibilidad del proyecto.
 
-<img width="921" height="552" alt="image" src="https://github.com/user-attachments/assets/72a9e2d9-ebb4-4d67-b10d-68c0039240c7" />
-<img width="921" height="442" alt="image" src="https://github.com/user-attachments/assets/62815279-61b7-475b-9979-352de50ca753" />
-<img width="921" height="405" alt="image" src="https://github.com/user-attachments/assets/90d98f11-40fd-48e6-a611-786b0329d2b5" />
+<img  alt="image" src="https://github.com/user-attachments/assets/72a9e2d9-ebb4-4d67-b10d-68c0039240c7" />
+<img alt="image" src="https://github.com/user-attachments/assets/62815279-61b7-475b-9979-352de50ca753" />
+<img alt="image" src="https://github.com/user-attachments/assets/90d98f11-40fd-48e6-a611-786b0329d2b5" />
 
 
 # Backlog

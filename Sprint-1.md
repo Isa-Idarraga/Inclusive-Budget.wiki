@@ -2,7 +2,7 @@
 Información General  
 Fecha: Domingo 10 de agosto de 2025  
 Tipo de ceremonia: Sprint Planning  
-Participantes: Isabella (Scrum Master), Juan José, Juan Esteban, Thomas, Samuel, Cliente  
+Participantes: Isabella (Scrum Master), Juan José, Juan Esteban, Thomas, Samuel
 Modalidad: Virtual  
 
 **Objetivos de la Reunión**  
@@ -28,6 +28,7 @@ Modalidad: Virtual
 - Registrar avances mínimos para la segunda semana de agosto.  
 
 **Evidencia**  
+![reunion 2](./fotos/reunion2sp2.jpg)
 
 ***
 
@@ -62,7 +63,7 @@ Modalidad: Virtual
 - Revisar coherencia visual de todos los dashboards.  
 
 **Evidencia**  
-
+![reunion 2](./fotos/reunion4sp2.png)
 ***
 
 
@@ -96,7 +97,7 @@ Modalidad: Presencial
 - Mejorar navegación entre dashboards.  
 
 **Evidencia**  
-
+![reunion 2](./fotos/reunion1sp2.jpg)
 ***
 
 
@@ -129,7 +130,7 @@ Modalidad: Virtual
 - Iniciar configuración de pruebas automatizadas.  
 
 **Evidencia**  
-
+![reunion 2](./fotos/reunion5sp2.png)
 
 
 
