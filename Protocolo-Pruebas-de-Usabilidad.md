@@ -160,14 +160,6 @@ Evaluar la usabilidad del sistema de presupuestación inclusiva con usuarios fin
 | Sprint 3 | Semana 1 | Preparación y reclutamiento (Día 1-2); Sesiones con Jefes de Obra (Día 3-4); Análisis preliminar (Día 5) |
 | Sprint 3 | Semana 2 | Sesiones con Maestros (Día 1-2); Constructores (Día 3); Análisis completo y reporte (Día 4-5) |
 
----
-
-## 7. ENTREGABLES
-- Reporte de hallazgos con problemas identificados  
-- Recomendaciones priorizadas  
-- Videos de sesiones (con consentimiento)  
-- Métricas de usabilidad por funcionalidad  
-- Plan de implementación de mejoras  
 
 ---
 
