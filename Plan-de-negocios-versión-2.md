@@ -1,45 +1,46 @@
-#  Plan de Negocios – Versión 2  
-**Proyecto:** Inclusive Budget  
-**Sprint 2 – MVP Versión 2**
+
+
+## 1. Segunda versión del Plan de Negocio
+
+### 1.1 Estrategia de Marketing y Ventas
+
+### 1.2 Finanzas
+
+#### 1.2.1 Presupuesto de Pre-operación
+
+#### 1.2.2 Presupuesto de la Operación
+
+##### 1.2.2.1 Costos Fijos
+
+##### 1.2.2.2 Costos Variables
+
+#### 1.2.3 Primer Año de Operación
+
+##### 1.2.3.1 Tipo de producto o servicio a ofrecer y valor de venta por unidad o cliente
+
+##### 1.2.3.2 Proyección en el primer año de operación
+
+#### 1.2.4 Balance y punto de equilibrio
 
 ---
 
-##  1. Estrategia de Marketing y Ventas
+## 2. Protocolo de Pruebas de Usabilidad
+
+### 2.1 Tareas
+
+### 2.2 Hipótesis y preguntas
+
+### 2.3 Criterios de evaluación
 
 ---
 
-##  2. Finanzas
+## 3. Pruebas Automáticas de Software
 
-### 2.1 Presupuesto de Pre-operación
+### 3.1 Estrategia de pruebas automáticas
 
-### 2.2 Presupuesto de Operación
+### 3.2 Funcionalidades y tipos de prueba
 
-#### 2.2.1 Costos Fijos
-
-#### 2.2.2 Costos Variables
+### 3.3 Cobertura y control de calidad
 
 ---
-
-##  3. Primer Año de Operación
-
-### 3.1 Tipo de Producto o Servicio y Valor de Venta por Unidad o Cliente
-
-### 3.2 Proyección del Primer Año de Operación
-
----
-
-##  4. Balance y Punto de Equilibrio
-
----
-
-##  5. Riesgos y Contingencias
-
-### 5.1 Riesgos
-
-### 5.2 Planes de Contingencia
-
-### 5.3 Resumen de Riesgos y Contingencias
-
----
-
 
