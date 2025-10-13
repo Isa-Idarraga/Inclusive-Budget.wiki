@@ -9,13 +9,13 @@
 | CP51   | [Editar Proyecto Existente](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/49) |
 | CP52   | [Eliminar Proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/50) |
 | CP53   | [Eliminar Material](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/52) |
-| CP54   | [Crear nuevos roles de trabajo](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/59) |
-| CP55   | [Validación de Tarifa Diaria](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/60)           |
-| CP56   | [Cálculo del Costo Total de Mano de Obra en el Presupuesto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/61)           |
-| CP57   | [Asignación de roles a un proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/62)           |
-| CP58   | [Visualizar roles asignados a un proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/63)        |
-| CP59   | [Ver lista de proveedores asociados a un material](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/69)        |
-| CP60   | [Ver lista de proveedores cuando no hay proveedores asociados](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/70)        |
+| CP54   | [Registrar consumo de materiales en fecha específica del calendario](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/172) |
+| CP55   | [Ver estado de registro en el calendario](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/174)           |
+| CP56   | [Alertar cuando se intenta registrar más material del disponible](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/175)           |
+| CP57   | [Acceso completo del Jefe a todas las funcionalidades](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/176)           |
+| CP58   | [Acceso y permisos del Constructor](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/177)        |
+| CP59   | [Acceso y permisos del Comercial](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/178)        |
+| CP60   | [Actualizar inventario automáticamente al registrar consumos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/173)        |
 | CP61   | [Editar proveedor con datos válidos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/71)        |
 | CP62   | [Cancelar edición de proveedor](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/72)        |
 | CP63   | [Validación de precio inválido](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/73) |
