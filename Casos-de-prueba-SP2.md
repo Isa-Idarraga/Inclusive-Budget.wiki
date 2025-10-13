@@ -1,4 +1,4 @@
-# Casos de prueba sprint 1
+# Casos de prueba sprint 2
 | Código | Historia de Usuario                                                                                      |
 |--------|----------------------------------------------------------------------------------------------------------|
 | CP01   | [Autenticación exitosa con credenciales válidas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/41)                     |
