@@ -2,7 +2,6 @@
 
 ## 1. Segunda versión del Plan de Negocio
 
-### 1.1 Estrategia de Marketing y Ventas
 ## 1.1 Estrategia de Marketing y Ventas
 
 ### 1.1.1 Público objetivo
