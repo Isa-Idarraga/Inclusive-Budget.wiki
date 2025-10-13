@@ -1,10 +1,10 @@
 # Casos de prueba sprint 2
 | Código | Historia de Usuario                                                                                      |
 |--------|----------------------------------------------------------------------------------------------------------|
-| CP46   | [Autenticación exitosa con credenciales válidas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/41)                     |
-| CP47   | [Crear Nuevo Proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/45)                     |
-| CP48   | [Crear Proyecto con Campos Obligatorios Vacíos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/47)         |
-| CP49   | [Editar roles y tarifas exitosamente](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/46) |
+| CP46   | [Exportar gastos diarios a Excel (estructura y totales)](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/156)                     |
+| CP47   | [Exportar presupuesto a Excel con hoja RESUMEN y 23 hojas de detalle por sección](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/157)                     |
+| CP48   | [Exportar gastos mensuales a Excel (filtrado por fecha y orden cronológico por día)](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/164)         |
+| CP49   | [Exportar todos los gastos del proyecto a Excel (agrupado por fechas)](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/165) |
 | CP50   | [Registrar entrada de materiales exitosamente](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/44) |
 | CP51   | [Editar Proyecto Existente](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/49) |
 | CP52   | [Eliminar Proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/50) |
