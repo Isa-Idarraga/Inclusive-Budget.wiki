@@ -1,5 +1,5 @@
 # Casos de prueba sprint 2
-| Código | Historia de Usuario                                                                                      |
+| Código | Nombre                                                                                      |
 |--------|----------------------------------------------------------------------------------------------------------|
 | CP46   | [Exportar gastos diarios a Excel (estructura y totales)](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/156)                     |
 | CP47   | [Exportar presupuesto a Excel con hoja RESUMEN y 23 hojas de detalle por sección](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/157)                     |
