@@ -192,7 +192,7 @@ A continuación presentamos los **supuestos**, el **detalle de costos e ingresos
 
 ---
 
-## 32 Costos fijos y justificativo
+## 3.2 Costos fijos y justificativo
 
 > **Nota:** Mantenimiento y administración se mantienen en 0 COP porque los realizamos internamente. En fases futuras se podrá valorar su costo de oportunidad.
 
