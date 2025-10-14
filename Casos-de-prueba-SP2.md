@@ -21,10 +21,10 @@
 | CP63   | [Edición de Presupuesto Existente](https://github.com/users/Isa-Idarraga/projects/2/views/7?pane=issue&itemId=133232748&issue=Isa-Idarraga%7CInclusive-Budget%7C144) |
 | CP64   | [Eliminar Proyecto con Presupuesto Detallado](https://github.com/users/Isa-Idarraga/projects/2/views/7?pane=issue&itemId=133233543&issue=Isa-Idarraga%7CInclusive-Budget%7C145)     |
 | CP65   | [Visualizar Presupuesto Detallado por Componente](https://github.com/users/Isa-Idarraga/projects/2/views/7?pane=issue&itemId=133234074&issue=Isa-Idarraga%7CInclusive-Budget%7C146)   |
-| CP66   | [Cancelar eliminación](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/76)       |
-| CP67   | [Eliminar proveedor preferido](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/77) |
-| CP68   | [Agregar proveedor con datos válidos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/78) |
-| CP69   | [Validación de campos obligatorios](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/79) |
+| CP66   | [Crear Nuevo Ítem Estándar](https://github.com/users/Isa-Idarraga/projects/2/views/7?pane=issue&itemId=133234291&issue=Isa-Idarraga%7CInclusive-Budget%7C147)       |
+| CP67   | [Eliminar Ítem Estándar Individual](https://github.com/users/Isa-Idarraga/projects/2/views/7?pane=issue&itemId=133236754&issue=Isa-Idarraga%7CInclusive-Budget%7C148) |
+| CP68   | [Editar Ítem Estándar Existente](https://github.com/users/Isa-Idarraga/projects/2/views/7?pane=issue&itemId=133236772&issue=Isa-Idarraga%7CInclusive-Budget%7C149) |
+| CP69   | [Asignar Trabajadores a Proyecto](https://github.com/users/Isa-Idarraga/projects/2/views/7?pane=issue&itemId=133239988&issue=Isa-Idarraga%7CInclusive-Budget%7C150) |
 | CP70   | [Unicidad de preferido al agregar](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/80) |
 | CP71   | [Cancelar alta de proveedor](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/81)         |
 | CP72   | [Autenticación exitosa con credenciales válidas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/90)         |
