@@ -16,7 +16,7 @@
 | CP58   | [Acceso y permisos del Constructor](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/177)        |
 | CP59   | [Acceso y permisos del Comercial](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/178)        |
 | CP60   | [Actualizar inventario automáticamente al registrar consumos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/173)        |
-| CP61   | [Editar proveedor con datos válidos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/71)        |
+| CP61   | [Crear Presupuesto Detallado Exitoso](https://github.com/users/Isa-Idarraga/projects/2/views/7?pane=issue&itemId=133231617&issue=Isa-Idarraga%7CInclusive-Budget%7C142)        |
 | CP62   | [Cancelar edición de proveedor](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/72)        |
 | CP63   | [Validación de precio inválido](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/73) |
 | CP64   | [Unicidad de proveedor preferido](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/74)     |
