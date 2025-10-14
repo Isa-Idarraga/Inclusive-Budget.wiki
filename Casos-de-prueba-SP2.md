@@ -18,8 +18,8 @@
 | CP60   | [Actualizar inventario automáticamente al registrar consumos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/173)        |
 | CP61   | [Crear Presupuesto Detallado Exitoso](https://github.com/users/Isa-Idarraga/projects/2/views/7?pane=issue&itemId=133231617&issue=Isa-Idarraga%7CInclusive-Budget%7C142)        |
 | CP62   | [Validaciones de Campos Obligatorios](https://github.com/users/Isa-Idarraga/projects/2/views/7?pane=issue&itemId=133232275&issue=Isa-Idarraga%7CInclusive-Budget%7C143)        |
-| CP63   | [Validación de precio inválido](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/73) |
-| CP64   | [Unicidad de proveedor preferido](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/74)     |
+| CP63   | [Edición de Presupuesto Existente](https://github.com/users/Isa-Idarraga/projects/2/views/7?pane=issue&itemId=133232748&issue=Isa-Idarraga%7CInclusive-Budget%7C144) |
+| CP64   | [Eliminar Proyecto con Presupuesto Detallado](https://github.com/users/Isa-Idarraga/projects/2/views/7?pane=issue&itemId=133233543&issue=Isa-Idarraga%7CInclusive-Budget%7C145)     |
 | CP65   | [Eliminar proveedor con confirmación](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/75)   |
 | CP66   | [Cancelar eliminación](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/76)       |
 | CP67   | [Eliminar proveedor preferido](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/77) |
