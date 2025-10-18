@@ -25,14 +25,11 @@
 | CP67   | [Eliminar Ítem Estándar Individual](https://github.com/users/Isa-Idarraga/projects/2/views/7?pane=issue&itemId=133236754&issue=Isa-Idarraga%7CInclusive-Budget%7C148) |
 | CP68   | [Editar Ítem Estándar Existente](https://github.com/users/Isa-Idarraga/projects/2/views/7?pane=issue&itemId=133236772&issue=Isa-Idarraga%7CInclusive-Budget%7C149) |
 | CP69   | [Asignar Trabajadores a Proyecto](https://github.com/users/Isa-Idarraga/projects/2/views/7?pane=issue&itemId=133239988&issue=Isa-Idarraga%7CInclusive-Budget%7C150) |
-| CP70   | [Unicidad de preferido al agregar](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/80) |
-| CP71   | [Cancelar alta de proveedor](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/81)         |
-| CP72   | [Autenticación exitosa con credenciales válidas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/90)         |
-| CP73   | [Contraseña incorrecta](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/91)         |
-| CP74   | [Permisos Jefe de obra](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/92) |
-| CP75   | [Permisos Gestor de inventario](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/93)   |
-| CP76   | [Crear material con datos válidos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/94)   |
-| CP77   | [Validación de formato de Código](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/95)                     |
-| CP78   | [Validaciones de obligatorios y rangos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/96)                     |
-| CP79   | [formatos permitidos y vista previa](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/97)                     |
-| CP80   | [Cancelar creación](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/98)         |
+| CP70   | [[Unicidad de preferido al agregar](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/80)](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/184) |
+| CP71   | [[Cancelar alta de proveedor](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/81)](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/185)         |
+| CP72   | [[Autenticación exitosa con credenciales válidas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/90)](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/186)         |
+| CP73   | [[Contraseña incorrecta](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/91)](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/187)         |
+| CP74   | [[Permisos Jefe de obra](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/92)](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/188) |
+| CP75   | [[Permisos Gestor de inventario](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/93)](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/189)   |
+| CP76   | [[Crear material con datos válidos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/94)](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/190)   |
+| CP77   | [[Validación de formato de Código](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/95)](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/191)                     |
