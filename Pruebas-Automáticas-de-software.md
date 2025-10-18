@@ -18,7 +18,7 @@ A continuación se documenta la estrategia:
 
 ### Evidencia de Ejecución Exitosa
 
-A continuación se presenta una captura del resultado de las pruebas exitosas ejecutadas sobre el sistema:
+A continuación se presenta una captura del resultado de las pruebas exitosas ejecutadas sobre el sistema para la funcionalidad de Calculo de Presupuesto y Dashboard con reporte de KPIs:
 
 ![Imagen de WhatsApp 2025-10-11 a las 14 28 10_2e67dc0c](https://github.com/user-attachments/assets/1fc9a959-7714-41eb-9b86-5877e9fea742)
 ![Imagen de WhatsApp 2025-10-11 a las 14 28 11_51480d5a](https://github.com/user-attachments/assets/ed903c50-2250-4512-9359-39e6c7018f17)
