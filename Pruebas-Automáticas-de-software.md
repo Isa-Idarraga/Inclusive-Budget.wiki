@@ -22,6 +22,7 @@ A continuación se presenta una captura del resultado de las pruebas exitosas ej
 
 
 ***Pruebas Automáticas - Cálculo Presupuesto***
+
 ![Imagen de WhatsApp 2025-10-11 a las 14 28 10_2e67dc0c](https://github.com/user-attachments/assets/1fc9a959-7714-41eb-9b86-5877e9fea742)
 ![Imagen de WhatsApp 2025-10-11 a las 14 28 11_51480d5a](https://github.com/user-attachments/assets/ed903c50-2250-4512-9359-39e6c7018f17)
 ![Imagen de WhatsApp 2025-10-11 a las 14 28 11_254e0160](https://github.com/user-attachments/assets/c2c2b67d-5b38-475c-9ba6-8500e7b014f3)
@@ -29,11 +30,13 @@ A continuación se presenta una captura del resultado de las pruebas exitosas ej
 ---
 
 ***Pruebas Automáticas - Dashboard y Reporte de KPIs***
+
 ![Imagen de WhatsApp 2025-10-12 a las 20 38 00_302cc9a7](https://github.com/user-attachments/assets/e9d3fbfa-6f86-46a2-8c63-0b42bf7ad272)
 
 ---
 
 ***Pruebas Automáticas - Exportación de Excel***
+
 ![Imagen de WhatsApp 2025-10-18 a las 17 52 42_2ae07b06](https://github.com/user-attachments/assets/fbff9246-a6b7-4eb8-a08c-9e5c3cf3659c)
 ![Imagen de WhatsApp 2025-10-18 a las 17 53 00_1c70e1ca](https://github.com/user-attachments/assets/b82892dc-1b9c-462c-8cf5-14043118603c)
 ![Imagen de WhatsApp 2025-10-18 a las 17 53 14_377a1704](https://github.com/user-attachments/assets/d1d51b2f-b65e-4aaf-a442-1a79fe698309)
