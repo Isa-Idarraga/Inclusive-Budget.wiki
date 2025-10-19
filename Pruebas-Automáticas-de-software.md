@@ -46,32 +46,7 @@ A continuación se presenta una captura del resultado de las pruebas exitosas ej
 
 ***Pruebas Automáticas - Chatbot***
 
-PS C:\Users\ASUS\Downloads\InclusiveBudgetProject\Inclusive-Budget> python manage.py test chatbot.tests_chatbot
-Found 12 test(s).
-Creating test database for alias 'default'...
-System check identified no issues (0 silenced).
-✅ Proyecto creado exitosamente: Casa unifamiliar - Proyecto IA (ID: 1)
-   Presupuesto calculado: $1,000,000
-✅ Prueba 6 PASADA: Proyecto IA creado - ID: 1, Presupuesto: $1,000,000
-.✅ Prueba 5 PASADA: Flujo IA iniciado (10 preguntas)
-.✅ Prueba 7 PASADA: API responde correctamente
-.✅ Prueba 8 PASADA: Flujo manual iniciado vía API
-.✅ Prueba 2 PASADA: Mensajes agregados correctamente
-.✅ Prueba 1 PASADA: Conversación creada correctamente
-.✅ Proyecto creado exitosamente: Casa de Prueba (ID: 2)
-   Presupuesto calculado: $1,000,000
-✅ Prueba 4 PASADA: Proyecto creado - ID: 2, Presupuesto: $1,000,000
-.✅ Prueba 3 PASADA: Flujo manual iniciado (40 pasos)
-.✅ Prueba 12 PASADA: Proyecto IA marcado correctamente con presupuesto $1,000,000
-.✅ Prueba 11 PASADA: Proyecto manual con presupuesto $1,000,000
-.✅ Prueba 10 PASADA: Conversación marcada como completada
-.✅ Prueba 9 PASADA: Conversión de Decimals funciona correctamente
-.
-----------------------------------------------------------------------
-Ran 12 tests in 52.847s
-
-OK
-Destroying test database for alias 'default'...
+![Imagen de WhatsApp 2025-10-18 a las 19 20 04_11b0c536](https://github.com/user-attachments/assets/60a117bb-3bac-4cf0-962b-1fea6cbe6600)
 
 
 > ✅ *Todas las funcionalidades entregadas están cubiertas por al menos una prueba automática. Esto garantiza que las principales operaciones del sistema han sido validadas mediante ejecución automatizada, asegurando calidad y estabilidad.*
