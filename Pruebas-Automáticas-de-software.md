@@ -49,4 +49,13 @@ A continuación se presenta una captura del resultado de las pruebas exitosas ej
 ![Imagen de WhatsApp 2025-10-18 a las 19 20 04_11b0c536](https://github.com/user-attachments/assets/60a117bb-3bac-4cf0-962b-1fea6cbe6600)
 
 
+---
+
+***Pruebas Automáticas - Roles, Calendario de Consumo e Inventario de Proyectos***
+
+![Imagen de WhatsApp 2025-10-18 a las 22 34 15_b3851bba](https://github.com/user-attachments/assets/43f09966-27d4-4d06-80fd-4420fbaea224)
+![Imagen de WhatsApp 2025-10-18 a las 22 37 57_a8639508](https://github.com/user-attachments/assets/98d08ca7-150b-4b7e-baf9-44083f8e871a)
+![Imagen de WhatsApp 2025-10-18 a las 22 42 35_b4c67956](https://github.com/user-attachments/assets/904801be-d919-4ee6-8ae2-4a6ed4ea08f8)
+
+
 > ✅ *Todas las funcionalidades entregadas están cubiertas por al menos una prueba automática. Esto garantiza que las principales operaciones del sistema han sido validadas mediante ejecución automatizada, asegurando calidad y estabilidad.*
