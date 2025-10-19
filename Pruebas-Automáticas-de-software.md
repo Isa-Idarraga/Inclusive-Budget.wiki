@@ -18,7 +18,7 @@ A continuación se documenta la estrategia:
 
 ### Evidencia de Ejecución Exitosa
 
-A continuación se presenta una captura del resultado de las pruebas exitosas ejecutadas sobre el sistema para la funcionalidad de Calculo de Presupuesto, Dashboard con reporte de KPIs, Chatbot y Exportación de Excel:
+A continuación se presenta una captura del resultado de las pruebas exitosas ejecutadas sobre el sistema para la funcionalidad de Calculo de Presupuesto, Dashboard con reporte de KPIs, Chatbot, Roles, Calendario de Consumo, Inventario de Proyectos y Exportación de Excel:
 
 
 ***Pruebas Automáticas - Cálculo Presupuesto***
