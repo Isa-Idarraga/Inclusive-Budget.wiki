@@ -73,3 +73,45 @@ El análisis de riesgos de **Inclusive Budget** evidencia una comprensión integ
 El proyecto mantiene **una estructura de mitigación preventiva, flexible y adaptativa**, apoyada en documentación técnica sólida, control presupuestal estricto y una cultura de mejora continua.  
 
 Gracias a estas medidas, el equipo cuenta con un marco de respuesta eficaz ante contingencias, reduciendo la probabilidad de disrupciones graves y fortaleciendo la viabilidad del proyecto en el corto y mediano plazo.
+
+## 2. Conclusión y Viabilidad
+
+El análisis técnico, económico y operativo realizado permite concluir que **Inclusive Budget** es **viable y sostenible** dentro del contexto académico y de aplicación profesional al que está orientado.  
+El proyecto combina un diseño modular con tecnologías de alta disponibilidad, escalabilidad en la nube y un enfoque centrado en la automatización de procesos constructivos y presupuestales.
+
+---
+
+### 2.1 Viabilidad técnica
+
+La arquitectura propuesta (Django + PostgreSQL + AWS) cumple con los estándares de calidad, seguridad y mantenibilidad requeridos para un sistema web moderno.  
+El uso de herramientas de código abierto, servicios escalables y entornos virtualizados facilita la expansión del proyecto sin depender de infraestructura costosa.  
+El equipo cuenta con las competencias necesarias en **desarrollo backend, frontend, integración de IA y despliegue en la nube**, garantizando la continuidad técnica del producto.
+
+---
+
+### 2.2 Viabilidad económica
+
+El modelo de costos se basa en una estructura inicial **de bajo presupuesto** gracias al uso de recursos educativos, infraestructura gratuita o subvencionada (GitHub Student Pack, AWS Educate, Render, etc.) y licencias open source.  
+El plan financiero proyecta **una rentabilidad positiva a mediano plazo**, sustentada en estrategias de monetización progresiva:
+
+- Suscripción mensual básica para pequeñas constructoras.  
+- Plan profesional con funciones de IA avanzada y reportes automatizados.  
+- Alianzas con instituciones educativas o entidades de fomento empresarial.  
+
+Esto permite que el flujo de ingresos potencial cubra los costos operativos y permita la reinversión continua en desarrollo y marketing.
+
+---
+
+### 2.3 Viabilidad operativa
+
+La organización del equipo sigue una estructura ágil con roles definidos (gestión, desarrollo, QA y documentación), reuniones periódicas y herramientas colaborativas como **Trello, GitHub y Notion**.  
+Este modelo favorece la comunicación continua, el seguimiento del progreso y la rápida respuesta ante cambios o incidentes.  
+El proyecto también dispone de documentación técnica completa, protocolos de despliegue y manuales de usuario, lo que asegura su mantenibilidad a largo plazo.
+
+---
+
+### 2.4 Conclusión general
+
+**Inclusive Budget** demuestra ser un proyecto **técnicamente sólido, económicamente factible y operativamente viable**.  
+La identificación temprana de riesgos, las estrategias de mitigación y el enfoque de desarrollo iterativo fortalecen su potencial de implementación real en el sector de la construcción.  
+En síntesis, el proyecto no solo es viable, sino que también **posee capacidad de evolución y escalabilidad**, pudiendo convertirse en una herramienta digital de impacto para la gestión eficiente de presupuestos e inventarios en obras civiles.
