@@ -58,4 +58,12 @@ A continuación se presenta una captura del resultado de las pruebas exitosas ej
 ![Imagen de WhatsApp 2025-10-18 a las 22 42 35_b4c67956](https://github.com/user-attachments/assets/904801be-d919-4ee6-8ae2-4a6ed4ea08f8)
 
 
+---
+
+***Pruebas Automáticas - Avance de proyecto por etapas del presupuesto***
+
+![Imagen de WhatsApp 2025-11-06 a las 23 20 41_00d74c21](https://github.com/user-attachments/assets/9edc8d30-bce1-4e92-b953-e169efabe46e)
+![Imagen de WhatsApp 2025-11-06 a las 23 21 02_3101a84d](https://github.com/user-attachments/assets/1edd122c-0f25-4b35-80cd-fdf630ec95b2)
+
+
 > ✅ *Todas las funcionalidades entregadas están cubiertas por al menos una prueba automática. Esto garantiza que las principales operaciones del sistema han sido validadas mediante ejecución automatizada, asegurando calidad y estabilidad.*
