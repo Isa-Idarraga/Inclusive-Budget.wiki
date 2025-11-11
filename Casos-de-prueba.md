@@ -73,5 +73,17 @@
 | CP75   | [Permisos Gestor de inventario](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/189)   |
 | CP76   | [Crear material con datos válidos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/190)   |
 | CP77   | [Validación de formato de Código](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/191)                     |
+| CP78 | [Visualización del campo de etapa en formulario de consumo](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/232) |
+| CP79 | [Validación de campo obligatorio de etapa](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/233) |
+| CP80 | [Registro exitoso de consumo con etapa asociada](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/234) |
+| CP81 | [Filtrado de consumos por etapa](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/235) |
+| CP82 | [Visualización y actualización de consumos antiguos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/236) |
+| CP83 | [Cálculo correcto del avance por etapa](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/238) |
+| CP84 | [Estados visuales del avance por etapa](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/239) |
+| CP85 | [Integración de consumos con avance por etapas](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/240) |
+| CP86 | [Exportación del avance por etapas a Excel](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/241) |
+| CP87 | [Visualización de todas las etapas del proyecto](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/242) |
+| CP88 | [Historial Cronológico de Proyectos](https://github.com/Isa-Idarraga/Inclusive-Budget/issues/243) |
+
 
 
