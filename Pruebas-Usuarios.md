@@ -554,9 +554,5 @@ Se realizará una prueba de usabilidad moderada con un participante (arquitecto/
 
 ---
 
-## 5. Conclusiones y Recomendaciones
-
-- La aplicación es adecuada para un usuario técnico, pero requiere correcciones puntuales en cálculos por dimensiones y mejoras de visibilidad en controles clave (porcentaje administración, exportes resumidos).
-- Bugs críticos a corregir: cálculo por dimensiones en códigos específicos; multiplicación por nuevo precio de proveedor; límite 9999 en consumos.
 
 
