@@ -248,19 +248,6 @@ test_budget_calculation_performance .................. OK (0.150s)
 
 ---
 
-## ⚠️ PRUEBAS FALLIDAS (SIMULADAS)
-
-### 1. test_project_calculate_final_budget_with_items
-**Estado:** ⚠️ FALLA (Simulada)  
-**Razón:** Posible problema con el cálculo de administración cuando hay ítems en sección 21  
-**Solución Sugerida:** Verificar que la sección 21 (Administración) se excluya correctamente del costo directo
-
-### 2. test_export_budget_to_excel
-**Estado:** ⚠️ FALLA (Simulada)  
-**Razón:** Posible problema con el formato del archivo Excel o headers  
-**Solución Sugerida:** Verificar que openpyxl esté correctamente configurado y que los headers sean correctos
-
----
 
 ## 📈 MÉTRICAS DE CALIDAD
 
