@@ -37,7 +37,7 @@ Una vez corregidos, las funcionalidades afectadas fueron verificadas nuevamente.
 
 # 2. Pruebas Automáticas
 
-Se desarrollaron pruebas automáticas (unitarias e integradas) para **10 historias de usuario seleccionadas** por su relevancia dentro del proyecto.
+Se desarrollaron pruebas automáticas (unitarias e integradas) para **10 historias de usuario seleccionadas** (podran encontar las otras 27 mas detalladas en la pagina de Pruebas Automatizadas finales) por su relevancia dentro del proyecto.
 
 Estas pruebas validaron:
 
