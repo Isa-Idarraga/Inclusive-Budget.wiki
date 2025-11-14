@@ -354,7 +354,7 @@ coverage report
 
 ---
 
-**Fecha de Simulación:** 2025-01-XX  
+**Fecha de ejecuccion:** 2025-10-11  
 **Versión del Sistema:** 1.0  
 **Framework de Pruebas:** Django TestCase  
 **Total de Pruebas:** 37  
